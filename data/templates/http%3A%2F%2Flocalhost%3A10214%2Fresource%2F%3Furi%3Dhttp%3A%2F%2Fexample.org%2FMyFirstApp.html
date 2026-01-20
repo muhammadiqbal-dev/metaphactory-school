@@ -1,0 +1,31 @@
+[[#if (ask "ASK { ?s ?p ?o }") ]]
+  <div class="page">
+    <h1>Knowledge Graph Visualization</h1>
+    
+    <!-- Simple Graph Visualization -->
+    <semantic-graph 
+      query='
+        CONSTRUCT {
+          ?source ?linkType ?target .
+        }
+        WHERE {
+          ?source ?linkType ?target .
+          FILTER(isIRI(?target))
+        }
+        LIMIT 100
+      '
+      height="2400px"
+    ></semantic-graph>
+    
+    <!-- Alternative: Tree View -->
+    <h2>Tree View</h2>
+    <semantic-tree
+  query='
+    SELECT ?item ?parent WHERE { ?item a ?type . OPTIONAL { ?item rdfs:subClassOf ?parent } } LIMIT 50
+  '
+  collapsed="false"
+></semantic-tree>
+  </div>
+[[else]]
+  <p>No data available in the knowledge graph.</p>
+[[/if]]

@@ -1,0 +1,1348 @@
+2025-12-18 21:34:35,399 INFO [main] com.metaphacts.di.PlatformPluginExtension - before bean discovery
+2025-12-18 21:34:35,433 INFO [main] com.metaphacts.plugin.AppPluginManager - Loaded plugins: {}
+2025-12-18 21:34:36,157 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Adding internal storage 'metaphactory':
+2025-12-18 21:34:36,158 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Creating readonly storage 'metaphactory' with config type com.metaphacts.services.storage.file.ClassPathStorage$Config
+2025-12-18 21:34:36,164 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Runtime storage is not defined, creating one as mutable file storage at: /runtime-data
+2025-12-18 21:34:36,186 INFO [main] com.metaphacts.security.ShiroServletConfig - Adding authentication filters to filter chain: [authcBasic, authc]
+2025-12-18 21:34:36,193 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Installing plugin extensions...
+2025-12-18 21:34:36,194 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Initializing plugins...
+2025-12-18 21:34:36,194 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Starting plugins...
+2025-12-18 21:34:36,194 INFO [main] com.metaphacts.plugin.AppPluginManager - Initializing plugins...
+2025-12-18 21:34:36,194 INFO [main] com.metaphacts.plugin.AppPluginManager - Starting plugins...
+2025-12-18 21:34:36,194 INFO [main] com.metaphacts.plugin.AppPluginManager - Started plugins: []
+2025-12-18 21:34:36,194 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Started plugins: []
+2025-12-18 21:34:36,194 INFO [main] com.metaphacts.di.MainServletConfig - Main platform servlet context initialized.
+2025-12-18 21:34:39,101 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "default"
+2025-12-18 21:34:39,113 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "default" successfully initialized
+2025-12-18 21:34:39,113 INFO [main] com.metaphacts.repository.RepositoryManager - Creating a default assets repository configuration
+2025-12-18 21:34:39,123 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "assets"
+2025-12-18 21:34:39,152 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "assets" successfully initialized
+2025-12-18 21:34:39,152 INFO [main] com.metaphacts.repository.RepositoryManager - Creating a default tests repository configuration
+2025-12-18 21:34:39,153 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "tests"
+2025-12-18 21:34:39,155 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "tests" successfully initialized
+2025-12-18 21:34:39,155 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "namedGraphs"
+2025-12-18 21:34:39,160 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "namedGraphs" successfully initialized
+2025-12-18 21:34:39,161 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "lookup"
+2025-12-18 21:34:39,164 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "lookup" successfully initialized
+2025-12-18 21:34:39,164 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "pathfinder"
+2025-12-18 21:34:39,167 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "pathfinder" successfully initialized
+2025-12-18 21:34:39,167 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "entityLookup"
+2025-12-18 21:34:39,168 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "entityLookup" successfully initialized
+2025-12-18 21:34:39,168 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "keywordSearch"
+2025-12-18 21:34:39,170 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "keywordSearch" successfully initialized
+2025-12-18 21:34:39,170 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "platformMetadata"
+2025-12-18 21:34:39,261 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "platformMetadata" successfully initialized
+2025-12-18 21:34:39,261 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "label"
+2025-12-18 21:34:39,263 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "label" successfully initialized
+2025-12-18 21:34:39,263 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "defaultEphedra"
+2025-12-18 21:34:39,267 WARN [main] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2025-12-18 21:34:39,281 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "defaultEphedra" successfully initialized
+2025-12-18 21:34:39,281 INFO [main] com.metaphacts.repository.RepositoryManager - Linked default repository for all default DB operations is 'defaultEphedra'
+2025-12-18 21:34:39,281 INFO [main] com.metaphacts.repository.RepositoryManager - Skipping sending test queries to repositories: disabled
+2025-12-18 21:34:39,340 INFO [main] com.metaphacts.di.MainServletConfig - Indexing template pages
+2025-12-18 21:34:39,345 INFO [main] com.metaphacts.templates.index.TemplateIndexManager - Re-indexing platform template index.
+2025-12-18 21:34:39,559 INFO [main] com.metaphacts.config.NamespaceRegistry - Initalizing NamespaceRegistry.
+2025-12-18 21:34:39,560 INFO [main] com.metaphacts.config.NamespaceRegistry - Found namespaces in app "metaphactory"
+2025-12-18 21:34:40,155 INFO [main] com.metaphacts.search.impl.DefaultSearchServiceManager - Creating SearchService of type metaphacts:regexSearch for repository default
+2025-12-18 21:34:40,165 INFO [main] com.metaphacts.search.impl.DefaultSearchServiceManager - Creating SearchService of type metaphacts:templateLookup for repository platformMetadata
+2025-12-18 21:34:42,306 INFO [main] com.metaphacts.templates.index.TemplateIndexManager - Update of platform template index completed. Duration: 2 seconds.
+2025-12-18 21:34:42,482 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Loading LDP assets...
+2025-12-18 21:34:42,482 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - All LDP assets loading finished
+2025-12-18 21:34:42,490 INFO [main] com.metaphacts.pathfinder.impl.DefaultPathFinderServiceManager - Creating PathFinderService of type metaphacts:sparqlUnionPathFinder for repository default
+2025-12-18 21:34:42,502 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager - Asset service has not been configured for assetStorage: no backing storage found.
+2025-12-18 21:34:42,502 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager - Asset service has not been configured: no backing storage for any of assetStorage
+2025-12-18 21:34:42,502 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager -  Asset service related functionality will not be available.
+2025-12-18 21:34:42,541 INFO [weld-worker-2] com.metaphacts.event.LoggingEventListener - Received async system event SystemStartupEvent, created at 2025-12-18T21:34:42.537212176Z
+2025-12-18 21:34:42,677 INFO [main] com.metaphacts.servlet.filter.MDCFilter - Init MDC Filter.
+2025-12-18 21:34:42,678 INFO [main] com.metaphacts.servlet.filter.HttpSecurityHeadersFilter - Initializing HTTP security headers filter.
+2025-12-18 21:34:42,973 INFO [main] com.metaphacts.rest.ContainerApplication - ContainerApplication: registering Swagger API as Container
+2025-12-18 21:34:43,097 INFO [main] com.metaphacts.rest.FormPersistenceApplication - FormPersistenceApplication: registering Swagger API as Form Persistence
+2025-12-18 21:34:43,252 INFO [main] com.metaphacts.rest.RestApplication - RestApplication: registering Swagger API as API
+2025-12-18 21:34:43,375 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Detected the following REST Extensions: []
+2025-12-18 21:34:43,376 INFO [main] com.metaphacts.rest.RestApplicationExtension - Trying to register the following RestExtensions: []
+2025-12-18 21:39:07,858 ERROR [qtp1699679644-189] org.eclipse.rdf4j.rio.helpers.ParseErrorLogger - [Rio fatal] Namespace prefix 'http' used but not defined (17, -1)
+2025-12-18 21:39:07,860 WARN [qtp1699679644-189] com.metaphacts.rest.endpoint.RepositoryManagerEndpoint - Could not parse the submitted configuration file for repository "default":Namespace prefix 'http' used but not defined [line 17]
+2025-12-18 21:40:50,898 ERROR [qtp1699679644-30] org.eclipse.rdf4j.rio.helpers.ParseErrorLogger - [Rio fatal] Namespace prefix 'http' used but not defined (17, -1)
+2025-12-18 21:40:50,898 WARN [qtp1699679644-30] com.metaphacts.rest.endpoint.RepositoryManagerEndpoint - Could not parse the submitted configuration file for repository "default":Namespace prefix 'http' used but not defined [line 17]
+2025-12-18 21:40:52,702 ERROR [qtp1699679644-25] org.eclipse.rdf4j.rio.helpers.ParseErrorLogger - [Rio fatal] Namespace prefix 'http' used but not defined (17, -1)
+2025-12-18 21:40:52,703 WARN [qtp1699679644-25] com.metaphacts.rest.endpoint.RepositoryManagerEndpoint - Could not parse the submitted configuration file for repository "default":Namespace prefix 'http' used but not defined [line 17]
+2025-12-18 21:40:54,018 ERROR [qtp1699679644-30] org.eclipse.rdf4j.rio.helpers.ParseErrorLogger - [Rio fatal] Namespace prefix 'http' used but not defined (17, -1)
+2025-12-18 21:40:54,019 WARN [qtp1699679644-30] com.metaphacts.rest.endpoint.RepositoryManagerEndpoint - Could not parse the submitted configuration file for repository "default":Namespace prefix 'http' used but not defined [line 17]
+2025-12-18 21:40:54,293 ERROR [qtp1699679644-25] org.eclipse.rdf4j.rio.helpers.ParseErrorLogger - [Rio fatal] Namespace prefix 'http' used but not defined (17, -1)
+2025-12-18 21:40:54,293 WARN [qtp1699679644-25] com.metaphacts.rest.endpoint.RepositoryManagerEndpoint - Could not parse the submitted configuration file for repository "default":Namespace prefix 'http' used but not defined [line 17]
+2025-12-18 21:40:54,449 ERROR [qtp1699679644-30] org.eclipse.rdf4j.rio.helpers.ParseErrorLogger - [Rio fatal] Namespace prefix 'http' used but not defined (17, -1)
+2025-12-18 21:40:54,449 WARN [qtp1699679644-30] com.metaphacts.rest.endpoint.RepositoryManagerEndpoint - Could not parse the submitted configuration file for repository "default":Namespace prefix 'http' used but not defined [line 17]
+2025-12-18 21:41:45,354 ERROR [qtp1699679644-192] org.eclipse.rdf4j.rio.helpers.ParseErrorLogger - [Rio fatal] Namespace prefix 'http' used but not defined (15, -1)
+2025-12-18 21:41:45,355 WARN [qtp1699679644-192] com.metaphacts.rest.endpoint.RepositoryManagerEndpoint - Could not parse the submitted configuration file for repository "default":Namespace prefix 'http' used but not defined [line 15]
+2025-12-18 21:42:08,058 ERROR [qtp1699679644-25] org.eclipse.rdf4j.rio.helpers.ParseErrorLogger - [Rio fatal] Namespace prefix 'http' used but not defined (15, -1)
+2025-12-18 21:42:08,059 WARN [qtp1699679644-25] com.metaphacts.rest.endpoint.RepositoryManagerEndpoint - Could not parse the submitted configuration file for repository "default":Namespace prefix 'http' used but not defined [line 15]
+2025-12-18 21:42:09,338 ERROR [qtp1699679644-190] org.eclipse.rdf4j.rio.helpers.ParseErrorLogger - [Rio fatal] Namespace prefix 'http' used but not defined (15, -1)
+2025-12-18 21:42:09,339 WARN [qtp1699679644-190] com.metaphacts.rest.endpoint.RepositoryManagerEndpoint - Could not parse the submitted configuration file for repository "default":Namespace prefix 'http' used but not defined [line 15]
+2025-12-18 21:42:10,279 ERROR [qtp1699679644-30] org.eclipse.rdf4j.rio.helpers.ParseErrorLogger - [Rio fatal] Namespace prefix 'http' used but not defined (15, -1)
+2025-12-18 21:42:10,280 WARN [qtp1699679644-30] com.metaphacts.rest.endpoint.RepositoryManagerEndpoint - Could not parse the submitted configuration file for repository "default":Namespace prefix 'http' used but not defined [line 15]
+2025-12-18 21:42:11,053 ERROR [qtp1699679644-190] org.eclipse.rdf4j.rio.helpers.ParseErrorLogger - [Rio fatal] Namespace prefix 'http' used but not defined (15, -1)
+2025-12-18 21:42:11,054 WARN [qtp1699679644-190] com.metaphacts.rest.endpoint.RepositoryManagerEndpoint - Could not parse the submitted configuration file for repository "default":Namespace prefix 'http' used but not defined [line 15]
+2025-12-18 21:42:11,468 ERROR [qtp1699679644-30] org.eclipse.rdf4j.rio.helpers.ParseErrorLogger - [Rio fatal] Namespace prefix 'http' used but not defined (15, -1)
+2025-12-18 21:42:11,468 WARN [qtp1699679644-30] com.metaphacts.rest.endpoint.RepositoryManagerEndpoint - Could not parse the submitted configuration file for repository "default":Namespace prefix 'http' used but not defined [line 15]
+2025-12-18 21:42:11,660 ERROR [qtp1699679644-190] org.eclipse.rdf4j.rio.helpers.ParseErrorLogger - [Rio fatal] Namespace prefix 'http' used but not defined (15, -1)
+2025-12-18 21:42:11,660 WARN [qtp1699679644-190] com.metaphacts.rest.endpoint.RepositoryManagerEndpoint - Could not parse the submitted configuration file for repository "default":Namespace prefix 'http' used but not defined [line 15]
+2025-12-18 21:42:11,846 ERROR [qtp1699679644-191] org.eclipse.rdf4j.rio.helpers.ParseErrorLogger - [Rio fatal] Namespace prefix 'http' used but not defined (15, -1)
+2025-12-18 21:42:11,847 WARN [qtp1699679644-191] com.metaphacts.rest.endpoint.RepositoryManagerEndpoint - Could not parse the submitted configuration file for repository "default":Namespace prefix 'http' used but not defined [line 15]
+2025-12-18 21:42:12,018 ERROR [qtp1699679644-30] org.eclipse.rdf4j.rio.helpers.ParseErrorLogger - [Rio fatal] Namespace prefix 'http' used but not defined (15, -1)
+2025-12-18 21:42:12,019 WARN [qtp1699679644-30] com.metaphacts.rest.endpoint.RepositoryManagerEndpoint - Could not parse the submitted configuration file for repository "default":Namespace prefix 'http' used but not defined [line 15]
+2025-12-18 22:03:29,176 WARN [qtp1699679644-190] com.metaphacts.rest.endpoint.RepositoryManagerEndpoint - Submitted repository configuration for the repository default is invalid: Repository ID default must match the value stored in the file: airline
+2025-12-18 22:03:31,526 WARN [qtp1699679644-30] com.metaphacts.rest.endpoint.RepositoryManagerEndpoint - Submitted repository configuration for the repository default is invalid: Repository ID default must match the value stored in the file: airline
+2025-12-18 22:03:31,732 WARN [qtp1699679644-190] com.metaphacts.rest.endpoint.RepositoryManagerEndpoint - Submitted repository configuration for the repository default is invalid: Repository ID default must match the value stored in the file: airline
+2025-12-18 22:03:31,869 WARN [qtp1699679644-30] com.metaphacts.rest.endpoint.RepositoryManagerEndpoint - Submitted repository configuration for the repository default is invalid: Repository ID default must match the value stored in the file: airline
+2025-12-18 22:03:52,476 ERROR [qtp1699679644-22] org.eclipse.rdf4j.rio.helpers.ParseErrorLogger - [Rio fatal] Namespace prefix 'http' used but not defined (17, -1)
+2025-12-18 22:03:52,477 WARN [qtp1699679644-22] com.metaphacts.rest.endpoint.RepositoryManagerEndpoint - Could not parse the submitted configuration file for repository "default":Namespace prefix 'http' used but not defined [line 17]
+2025-12-18 22:04:42,704 ERROR [qtp1699679644-187] org.eclipse.rdf4j.rio.helpers.ParseErrorLogger - [Rio fatal] Namespace prefix 'http' used but not defined (17, -1)
+2025-12-18 22:04:42,705 WARN [qtp1699679644-187] com.metaphacts.rest.endpoint.RepositoryManagerEndpoint - Could not parse the submitted configuration file for repository "default":Namespace prefix 'http' used but not defined [line 17]
+2025-12-18 22:06:08,718 ERROR [qtp1699679644-30] org.eclipse.rdf4j.rio.helpers.ParseErrorLogger - [Rio fatal] Namespace prefix 'http' used but not defined (17, -1)
+2025-12-18 22:06:08,719 WARN [qtp1699679644-30] com.metaphacts.rest.endpoint.RepositoryManagerEndpoint - Could not parse the submitted configuration file for repository "default":Namespace prefix 'http' used but not defined [line 17]
+2025-12-18 22:06:21,217 ERROR [qtp1699679644-22] org.eclipse.rdf4j.rio.helpers.ParseErrorLogger - [Rio fatal] Namespace prefix 'http' used but not defined (17, -1)
+2025-12-18 22:06:21,218 WARN [qtp1699679644-22] com.metaphacts.rest.endpoint.RepositoryManagerEndpoint - Could not parse the submitted configuration file for repository "default":Namespace prefix 'http' used but not defined [line 17]
+2025-12-18 22:06:21,805 ERROR [qtp1699679644-187] org.eclipse.rdf4j.rio.helpers.ParseErrorLogger - [Rio fatal] Namespace prefix 'http' used but not defined (17, -1)
+2025-12-18 22:06:21,806 WARN [qtp1699679644-187] com.metaphacts.rest.endpoint.RepositoryManagerEndpoint - Could not parse the submitted configuration file for repository "default":Namespace prefix 'http' used but not defined [line 17]
+2025-12-18 22:06:22,001 ERROR [qtp1699679644-22] org.eclipse.rdf4j.rio.helpers.ParseErrorLogger - [Rio fatal] Namespace prefix 'http' used but not defined (17, -1)
+2025-12-18 22:06:22,001 WARN [qtp1699679644-22] com.metaphacts.rest.endpoint.RepositoryManagerEndpoint - Could not parse the submitted configuration file for repository "default":Namespace prefix 'http' used but not defined [line 17]
+2025-12-18 22:06:22,172 ERROR [qtp1699679644-187] org.eclipse.rdf4j.rio.helpers.ParseErrorLogger - [Rio fatal] Namespace prefix 'http' used but not defined (17, -1)
+2025-12-18 22:06:22,173 WARN [qtp1699679644-187] com.metaphacts.rest.endpoint.RepositoryManagerEndpoint - Could not parse the submitted configuration file for repository "default":Namespace prefix 'http' used but not defined [line 17]
+2025-12-18 22:06:22,354 ERROR [qtp1699679644-22] org.eclipse.rdf4j.rio.helpers.ParseErrorLogger - [Rio fatal] Namespace prefix 'http' used but not defined (17, -1)
+2025-12-18 22:06:22,355 WARN [qtp1699679644-22] com.metaphacts.rest.endpoint.RepositoryManagerEndpoint - Could not parse the submitted configuration file for repository "default":Namespace prefix 'http' used but not defined [line 17]
+2025-12-18 22:06:22,540 ERROR [qtp1699679644-187] org.eclipse.rdf4j.rio.helpers.ParseErrorLogger - [Rio fatal] Namespace prefix 'http' used but not defined (17, -1)
+2025-12-18 22:06:22,541 WARN [qtp1699679644-187] com.metaphacts.rest.endpoint.RepositoryManagerEndpoint - Could not parse the submitted configuration file for repository "default":Namespace prefix 'http' used but not defined [line 17]
+2025-12-18 22:07:06,138 ERROR [qtp1699679644-189] org.eclipse.rdf4j.rio.helpers.ParseErrorLogger - [Rio fatal] Namespace prefix 'http' used but not defined (17, -1)
+2025-12-18 22:07:06,139 WARN [qtp1699679644-189] com.metaphacts.rest.endpoint.RepositoryManagerEndpoint - Could not parse the submitted configuration file for repository "default":Namespace prefix 'http' used but not defined [line 17]
+2025-12-18 22:12:48,883 WARN [qtp1699679644-264] com.metaphacts.rest.endpoint.RepositoryManagerEndpoint - Submitted repository configuration for the repository default is invalid: Repository ID default must match the value stored in the file: airline
+2025-12-18 22:13:00,531 ERROR [qtp1699679644-30] org.eclipse.rdf4j.rio.helpers.ParseErrorLogger - [Rio fatal] Namespace prefix 'http' used but not defined (15, -1)
+2025-12-18 22:13:00,532 WARN [qtp1699679644-30] com.metaphacts.rest.endpoint.RepositoryManagerEndpoint - Could not parse the submitted configuration file for repository "default":Namespace prefix 'http' used but not defined [line 15]
+2025-12-18 22:13:32,046 WARN [qtp1699679644-263] com.metaphacts.rest.endpoint.RepositoryManagerEndpoint - Submitted repository configuration for the repository default is invalid: Repository ID default must match the value stored in the file: airline
+2025-12-18 22:13:40,473 INFO [qtp1699679644-189] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "default"
+2025-12-18 22:13:40,480 INFO [qtp1699679644-189] com.metaphacts.repository.RepositoryManager - Repository with id "default" successfully initialized
+2025-12-18 22:13:40,480 INFO [qtp1699679644-189] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "defaultEphedra"
+2025-12-18 22:13:40,481 INFO [qtp1699679644-189] com.metaphacts.repository.RepositoryManager - Repository with id "defaultEphedra" successfully initialized
+2025-12-18 22:13:40,547 INFO [qtp1699679644-187] com.metaphacts.search.impl.DefaultSearchServiceManager - Creating SearchService of type metaphacts:graphdbSearch for repository default
+2025-12-18 22:13:40,556 INFO [qtp1699679644-187] com.metaphacts.search.impl.DefaultSearchServiceManager - Creating SearchService of type metaphacts:templateLookup for repository platformMetadata
+2025-12-18 23:17:23,670 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository manager.
+2025-12-18 23:17:23,669 INFO [Thread-15] com.metaphacts.services.DefaultServiceManager - Trying to shutdown service manager.
+2025-12-18 23:17:23,679 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "namedGraphs".
+2025-12-18 23:17:23,683 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "lookup".
+2025-12-18 23:17:23,683 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "pathfinder".
+2025-12-18 23:17:23,684 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "keywordSearch".
+2025-12-18 23:17:23,684 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "label".
+2025-12-18 23:17:23,684 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "proxyToDefault".
+2025-12-18 23:17:23,684 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "tests".
+2025-12-18 23:17:23,686 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "entityLookup".
+2025-12-18 23:17:23,687 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "platformMetadata".
+2025-12-18 23:17:23,708 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "defaultEphedra".
+2025-12-18 23:17:23,709 WARN [Thread-11] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2025-12-18 23:17:23,791 INFO [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Shutting down repositories.
+2025-12-18 23:17:23,792 WARN [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2025-12-18 23:17:23,792 WARN [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Failed to unregister RepositoryManager shutdown hook: Shutdown in progress
+2025-12-18 23:17:23,792 INFO [JettyShutdownThread] com.metaphacts.services.DefaultServiceManager - Shutting down services.
+2025-12-18 23:17:23,792 WARN [JettyShutdownThread] com.metaphacts.services.DefaultServiceManager - Failed to unregister ServiceManager shutdown hook: Shutdown in progress
+2025-12-18 23:17:23,793 INFO [JettyShutdownThread] com.metaphacts.services.storage.MainPlatformStorage - Shutting main platform storage and managed child storages
+2025-12-18 23:17:23,809 INFO [JettyShutdownThread] com.metaphacts.di.MainServletConfig - Main platform servlet context in process of shutting down.
+2025-12-19 15:05:22,734 INFO [main] com.metaphacts.di.PlatformPluginExtension - before bean discovery
+2025-12-19 15:05:22,791 INFO [main] com.metaphacts.plugin.AppPluginManager - Loaded plugins: {}
+2025-12-19 15:05:23,626 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Adding internal storage 'metaphactory':
+2025-12-19 15:05:23,626 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Creating readonly storage 'metaphactory' with config type com.metaphacts.services.storage.file.ClassPathStorage$Config
+2025-12-19 15:05:23,631 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Runtime storage is not defined, creating one as mutable file storage at: /runtime-data
+2025-12-19 15:05:23,653 INFO [main] com.metaphacts.security.ShiroServletConfig - Adding authentication filters to filter chain: [authcBasic, authc]
+2025-12-19 15:05:23,660 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Installing plugin extensions...
+2025-12-19 15:05:23,661 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Initializing plugins...
+2025-12-19 15:05:23,661 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Starting plugins...
+2025-12-19 15:05:23,661 INFO [main] com.metaphacts.plugin.AppPluginManager - Initializing plugins...
+2025-12-19 15:05:23,661 INFO [main] com.metaphacts.plugin.AppPluginManager - Starting plugins...
+2025-12-19 15:05:23,661 INFO [main] com.metaphacts.plugin.AppPluginManager - Started plugins: []
+2025-12-19 15:05:23,661 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Started plugins: []
+2025-12-19 15:05:23,661 INFO [main] com.metaphacts.di.MainServletConfig - Main platform servlet context initialized.
+2025-12-19 15:05:26,999 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "namedGraphs"
+2025-12-19 15:05:27,008 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "namedGraphs" successfully initialized
+2025-12-19 15:05:27,008 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "lookup"
+2025-12-19 15:05:27,012 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "lookup" successfully initialized
+2025-12-19 15:05:27,013 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "pathfinder"
+2025-12-19 15:05:27,015 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "pathfinder" successfully initialized
+2025-12-19 15:05:27,015 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "default"
+2025-12-19 15:05:27,021 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "default" successfully initialized
+2025-12-19 15:05:27,022 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "assets"
+2025-12-19 15:05:27,053 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "assets" successfully initialized
+2025-12-19 15:05:27,053 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "tests"
+2025-12-19 15:05:27,055 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "tests" successfully initialized
+2025-12-19 15:05:27,055 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "entityLookup"
+2025-12-19 15:05:27,056 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "entityLookup" successfully initialized
+2025-12-19 15:05:27,056 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "keywordSearch"
+2025-12-19 15:05:27,058 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "keywordSearch" successfully initialized
+2025-12-19 15:05:27,058 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "platformMetadata"
+2025-12-19 15:05:27,092 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "platformMetadata" successfully initialized
+2025-12-19 15:05:27,092 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "label"
+2025-12-19 15:05:27,094 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "label" successfully initialized
+2025-12-19 15:05:27,094 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "defaultEphedra"
+2025-12-19 15:05:27,097 WARN [main] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2025-12-19 15:05:27,111 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "defaultEphedra" successfully initialized
+2025-12-19 15:05:27,112 INFO [main] com.metaphacts.repository.RepositoryManager - Linked default repository for all default DB operations is 'defaultEphedra'
+2025-12-19 15:05:27,112 INFO [main] com.metaphacts.repository.RepositoryManager - Skipping sending test queries to repositories: disabled
+2025-12-19 15:05:27,168 INFO [main] com.metaphacts.di.MainServletConfig - Indexing template pages
+2025-12-19 15:05:27,177 INFO [main] com.metaphacts.templates.index.TemplateIndexManager - Re-indexing platform template index.
+2025-12-19 15:05:27,361 INFO [main] com.metaphacts.config.NamespaceRegistry - Initalizing NamespaceRegistry.
+2025-12-19 15:05:27,362 INFO [main] com.metaphacts.config.NamespaceRegistry - Found namespaces in app "metaphactory"
+2025-12-19 15:05:30,296 INFO [main] com.metaphacts.templates.index.TemplateIndexManager - Update of platform template index completed. Duration: 3 seconds.
+2025-12-19 15:05:30,370 INFO [main] com.metaphacts.search.impl.DefaultSearchServiceManager - Creating SearchService of type metaphacts:graphdbSearch for repository default
+2025-12-19 15:05:30,385 INFO [main] com.metaphacts.search.impl.DefaultSearchServiceManager - Creating SearchService of type metaphacts:templateLookup for repository platformMetadata
+2025-12-19 15:05:30,438 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Loading LDP assets...
+2025-12-19 15:05:30,438 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - All LDP assets loading finished
+2025-12-19 15:05:30,447 INFO [main] com.metaphacts.pathfinder.impl.DefaultPathFinderServiceManager - Creating PathFinderService of type metaphacts:graphDBPathFinder for repository default
+2025-12-19 15:05:30,470 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager - Asset service has not been configured for assetStorage: no backing storage found.
+2025-12-19 15:05:30,471 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager - Asset service has not been configured: no backing storage for any of assetStorage
+2025-12-19 15:05:30,473 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager -  Asset service related functionality will not be available.
+2025-12-19 15:05:30,517 INFO [weld-worker-6] com.metaphacts.event.LoggingEventListener - Received async system event SystemStartupEvent, created at 2025-12-19T15:05:30.509274423Z
+2025-12-19 15:05:30,685 INFO [main] com.metaphacts.servlet.filter.MDCFilter - Init MDC Filter.
+2025-12-19 15:05:30,685 INFO [main] com.metaphacts.servlet.filter.HttpSecurityHeadersFilter - Initializing HTTP security headers filter.
+2025-12-19 15:05:31,088 INFO [main] com.metaphacts.rest.ContainerApplication - ContainerApplication: registering Swagger API as Container
+2025-12-19 15:05:31,273 INFO [main] com.metaphacts.rest.FormPersistenceApplication - FormPersistenceApplication: registering Swagger API as Form Persistence
+2025-12-19 15:05:31,472 INFO [main] com.metaphacts.rest.RestApplication - RestApplication: registering Swagger API as API
+2025-12-19 15:05:31,616 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Detected the following REST Extensions: []
+2025-12-19 15:05:31,616 INFO [main] com.metaphacts.rest.RestApplicationExtension - Trying to register the following RestExtensions: []
+2025-12-19 16:51:59,969 INFO [qtp1699679644-405] com.metaphacts.repository.graphdb.GraphDBConnectorManager - No GraphDB connectors found in repository 'default' that can be used for optimized full text search. Falling back to SPARQL 1.1 regex based search. Refer to the GraphDB documentation for setting up a Connector that can be used for fulltext search.
+2025-12-19 16:52:43,223 WARN [qtp1699679644-406] com.metaphacts.rest.DefaultExceptionMapper - Unhandled error during web request: Not a valid (absolute) IRI: 
+2025-12-19 16:53:54,427 WARN [qtp1699679644-406] org.eclipse.rdf4j.http.client.SPARQLProtocolSession - Server reports problem: MALFORMED DATA (enable debug logging for full details)
+2025-12-19 16:53:54,428 WARN [qtp1699679644-406] com.metaphacts.rest.endpoint.RDFGraphStoreEndpoint - Failed to create graph via graph store endpoint: unqualified attribute 'lang' not allowed [line 2, column 17]
+2025-12-19 21:33:21,014 INFO [Thread-16] com.metaphacts.services.DefaultServiceManager - Trying to shutdown service manager.
+2025-12-19 21:33:21,014 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository manager.
+2025-12-19 21:33:21,019 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "namedGraphs".
+2025-12-19 21:33:21,020 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "lookup".
+2025-12-19 21:33:21,020 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "pathfinder".
+2025-12-19 21:33:21,020 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "keywordSearch".
+2025-12-19 21:33:21,020 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "label".
+2025-12-19 21:33:21,021 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "proxyToDefault".
+2025-12-19 21:33:21,022 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "tests".
+2025-12-19 21:33:21,036 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "entityLookup".
+2025-12-19 21:33:21,040 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "platformMetadata".
+2025-12-19 21:33:21,057 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "defaultEphedra".
+2025-12-19 21:33:21,061 WARN [Thread-12] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2025-12-19 21:33:21,155 INFO [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Shutting down repositories.
+2025-12-19 21:33:21,155 WARN [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2025-12-19 21:33:21,155 WARN [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Failed to unregister RepositoryManager shutdown hook: Shutdown in progress
+2025-12-19 21:33:21,156 INFO [JettyShutdownThread] com.metaphacts.services.DefaultServiceManager - Shutting down services.
+2025-12-19 21:33:21,156 WARN [JettyShutdownThread] com.metaphacts.services.DefaultServiceManager - Failed to unregister ServiceManager shutdown hook: Shutdown in progress
+2025-12-19 21:33:21,157 INFO [JettyShutdownThread] com.metaphacts.services.storage.MainPlatformStorage - Shutting main platform storage and managed child storages
+2025-12-19 21:33:21,170 INFO [JettyShutdownThread] com.metaphacts.di.MainServletConfig - Main platform servlet context in process of shutting down.
+2025-12-22 16:14:31,935 INFO [main] com.metaphacts.di.PlatformPluginExtension - before bean discovery
+2025-12-22 16:14:31,979 INFO [main] com.metaphacts.plugin.AppPluginManager - Loaded plugins: {}
+2025-12-22 16:14:32,748 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Adding internal storage 'metaphactory':
+2025-12-22 16:14:32,748 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Creating readonly storage 'metaphactory' with config type com.metaphacts.services.storage.file.ClassPathStorage$Config
+2025-12-22 16:14:32,753 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Runtime storage is not defined, creating one as mutable file storage at: /runtime-data
+2025-12-22 16:14:32,777 INFO [main] com.metaphacts.security.ShiroServletConfig - Adding authentication filters to filter chain: [authcBasic, authc]
+2025-12-22 16:14:32,784 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Installing plugin extensions...
+2025-12-22 16:14:32,784 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Initializing plugins...
+2025-12-22 16:14:32,784 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Starting plugins...
+2025-12-22 16:14:32,784 INFO [main] com.metaphacts.plugin.AppPluginManager - Initializing plugins...
+2025-12-22 16:14:32,784 INFO [main] com.metaphacts.plugin.AppPluginManager - Starting plugins...
+2025-12-22 16:14:32,784 INFO [main] com.metaphacts.plugin.AppPluginManager - Started plugins: []
+2025-12-22 16:14:32,784 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Started plugins: []
+2025-12-22 16:14:32,784 INFO [main] com.metaphacts.di.MainServletConfig - Main platform servlet context initialized.
+2025-12-22 16:14:35,847 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "namedGraphs"
+2025-12-22 16:14:35,856 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "namedGraphs" successfully initialized
+2025-12-22 16:14:35,856 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "lookup"
+2025-12-22 16:14:35,860 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "lookup" successfully initialized
+2025-12-22 16:14:35,861 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "pathfinder"
+2025-12-22 16:14:35,863 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "pathfinder" successfully initialized
+2025-12-22 16:14:35,863 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "default"
+2025-12-22 16:14:35,870 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "default" successfully initialized
+2025-12-22 16:14:35,870 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "assets"
+2025-12-22 16:14:35,904 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "assets" successfully initialized
+2025-12-22 16:14:35,904 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "tests"
+2025-12-22 16:14:35,907 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "tests" successfully initialized
+2025-12-22 16:14:35,908 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "entityLookup"
+2025-12-22 16:14:35,910 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "entityLookup" successfully initialized
+2025-12-22 16:14:35,910 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "keywordSearch"
+2025-12-22 16:14:35,911 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "keywordSearch" successfully initialized
+2025-12-22 16:14:35,911 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "platformMetadata"
+2025-12-22 16:14:35,946 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "platformMetadata" successfully initialized
+2025-12-22 16:14:35,946 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "label"
+2025-12-22 16:14:35,948 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "label" successfully initialized
+2025-12-22 16:14:35,948 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "defaultEphedra"
+2025-12-22 16:14:35,951 WARN [main] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2025-12-22 16:14:35,966 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "defaultEphedra" successfully initialized
+2025-12-22 16:14:35,967 INFO [main] com.metaphacts.repository.RepositoryManager - Linked default repository for all default DB operations is 'defaultEphedra'
+2025-12-22 16:14:35,967 INFO [main] com.metaphacts.repository.RepositoryManager - Skipping sending test queries to repositories: disabled
+2025-12-22 16:14:36,021 INFO [main] com.metaphacts.di.MainServletConfig - Indexing template pages
+2025-12-22 16:14:36,028 INFO [main] com.metaphacts.templates.index.TemplateIndexManager - Re-indexing platform template index.
+2025-12-22 16:14:36,237 INFO [main] com.metaphacts.config.NamespaceRegistry - Initalizing NamespaceRegistry.
+2025-12-22 16:14:36,238 INFO [main] com.metaphacts.config.NamespaceRegistry - Found namespaces in app "metaphactory"
+2025-12-22 16:14:39,142 INFO [main] com.metaphacts.templates.index.TemplateIndexManager - Update of platform template index completed. Duration: 3 seconds.
+2025-12-22 16:14:39,220 INFO [main] com.metaphacts.search.impl.DefaultSearchServiceManager - Creating SearchService of type metaphacts:graphdbSearch for repository default
+2025-12-22 16:14:39,245 INFO [main] com.metaphacts.search.impl.DefaultSearchServiceManager - Creating SearchService of type metaphacts:templateLookup for repository platformMetadata
+2025-12-22 16:14:39,304 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Loading LDP assets...
+2025-12-22 16:14:39,304 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - All LDP assets loading finished
+2025-12-22 16:14:39,311 INFO [main] com.metaphacts.pathfinder.impl.DefaultPathFinderServiceManager - Creating PathFinderService of type metaphacts:graphDBPathFinder for repository default
+2025-12-22 16:14:39,348 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager - Asset service has not been configured for assetStorage: no backing storage found.
+2025-12-22 16:14:39,348 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager - Asset service has not been configured: no backing storage for any of assetStorage
+2025-12-22 16:14:39,348 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager -  Asset service related functionality will not be available.
+2025-12-22 16:14:39,389 INFO [weld-worker-1] com.metaphacts.event.LoggingEventListener - Received async system event SystemStartupEvent, created at 2025-12-22T16:14:39.380361006Z
+2025-12-22 16:14:39,583 INFO [main] com.metaphacts.servlet.filter.MDCFilter - Init MDC Filter.
+2025-12-22 16:14:39,585 INFO [main] com.metaphacts.servlet.filter.HttpSecurityHeadersFilter - Initializing HTTP security headers filter.
+2025-12-22 16:14:39,995 INFO [main] com.metaphacts.rest.ContainerApplication - ContainerApplication: registering Swagger API as Container
+2025-12-22 16:14:40,159 INFO [main] com.metaphacts.rest.FormPersistenceApplication - FormPersistenceApplication: registering Swagger API as Form Persistence
+2025-12-22 16:14:40,397 INFO [main] com.metaphacts.rest.RestApplication - RestApplication: registering Swagger API as API
+2025-12-22 16:14:40,557 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Detected the following REST Extensions: []
+2025-12-22 16:14:40,558 INFO [main] com.metaphacts.rest.RestApplicationExtension - Trying to register the following RestExtensions: []
+2025-12-22 23:29:53,914 INFO [Thread-16] com.metaphacts.services.DefaultServiceManager - Trying to shutdown service manager.
+2025-12-22 23:29:53,917 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository manager.
+2025-12-22 23:29:53,925 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "namedGraphs".
+2025-12-22 23:29:53,927 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "lookup".
+2025-12-22 23:29:53,927 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "pathfinder".
+2025-12-22 23:29:53,927 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "keywordSearch".
+2025-12-22 23:29:53,928 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "label".
+2025-12-22 23:29:53,928 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "proxyToDefault".
+2025-12-22 23:29:53,931 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "tests".
+2025-12-22 23:29:53,934 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "entityLookup".
+2025-12-22 23:29:53,935 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "platformMetadata".
+2025-12-22 23:29:53,949 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "defaultEphedra".
+2025-12-22 23:29:53,954 WARN [Thread-12] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2025-12-22 23:29:54,011 INFO [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Shutting down repositories.
+2025-12-22 23:29:54,011 WARN [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2025-12-22 23:29:54,012 WARN [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Failed to unregister RepositoryManager shutdown hook: Shutdown in progress
+2025-12-22 23:29:54,012 INFO [JettyShutdownThread] com.metaphacts.services.DefaultServiceManager - Shutting down services.
+2025-12-22 23:29:54,012 WARN [JettyShutdownThread] com.metaphacts.services.DefaultServiceManager - Failed to unregister ServiceManager shutdown hook: Shutdown in progress
+2025-12-22 23:29:54,013 INFO [JettyShutdownThread] com.metaphacts.services.storage.MainPlatformStorage - Shutting main platform storage and managed child storages
+2025-12-22 23:29:54,025 INFO [JettyShutdownThread] com.metaphacts.di.MainServletConfig - Main platform servlet context in process of shutting down.
+2026-01-02 15:55:36,497 INFO [main] com.metaphacts.di.PlatformPluginExtension - before bean discovery
+2026-01-02 15:55:36,549 INFO [main] com.metaphacts.plugin.AppPluginManager - Loaded plugins: {}
+2026-01-02 15:55:37,291 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Adding internal storage 'metaphactory':
+2026-01-02 15:55:37,292 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Creating readonly storage 'metaphactory' with config type com.metaphacts.services.storage.file.ClassPathStorage$Config
+2026-01-02 15:55:37,297 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Runtime storage is not defined, creating one as mutable file storage at: /runtime-data
+2026-01-02 15:55:37,319 INFO [main] com.metaphacts.security.ShiroServletConfig - Adding authentication filters to filter chain: [authcBasic, authc]
+2026-01-02 15:55:37,326 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Installing plugin extensions...
+2026-01-02 15:55:37,327 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Initializing plugins...
+2026-01-02 15:55:37,327 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Starting plugins...
+2026-01-02 15:55:37,327 INFO [main] com.metaphacts.plugin.AppPluginManager - Initializing plugins...
+2026-01-02 15:55:37,327 INFO [main] com.metaphacts.plugin.AppPluginManager - Starting plugins...
+2026-01-02 15:55:37,327 INFO [main] com.metaphacts.plugin.AppPluginManager - Started plugins: []
+2026-01-02 15:55:37,327 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Started plugins: []
+2026-01-02 15:55:37,327 INFO [main] com.metaphacts.di.MainServletConfig - Main platform servlet context initialized.
+2026-01-02 15:55:40,343 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "namedGraphs"
+2026-01-02 15:55:40,354 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "namedGraphs" successfully initialized
+2026-01-02 15:55:40,354 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "lookup"
+2026-01-02 15:55:40,363 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "lookup" successfully initialized
+2026-01-02 15:55:40,363 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "pathfinder"
+2026-01-02 15:55:40,366 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "pathfinder" successfully initialized
+2026-01-02 15:55:40,367 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "default"
+2026-01-02 15:55:40,374 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "default" successfully initialized
+2026-01-02 15:55:40,375 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "assets"
+2026-01-02 15:55:40,412 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "assets" successfully initialized
+2026-01-02 15:55:40,412 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "tests"
+2026-01-02 15:55:40,414 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "tests" successfully initialized
+2026-01-02 15:55:40,415 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "entityLookup"
+2026-01-02 15:55:40,416 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "entityLookup" successfully initialized
+2026-01-02 15:55:40,417 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "keywordSearch"
+2026-01-02 15:55:40,418 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "keywordSearch" successfully initialized
+2026-01-02 15:55:40,418 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "platformMetadata"
+2026-01-02 15:55:40,455 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "platformMetadata" successfully initialized
+2026-01-02 15:55:40,455 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "label"
+2026-01-02 15:55:40,457 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "label" successfully initialized
+2026-01-02 15:55:40,457 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "defaultEphedra"
+2026-01-02 15:55:40,462 WARN [main] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2026-01-02 15:55:40,478 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "defaultEphedra" successfully initialized
+2026-01-02 15:55:40,479 INFO [main] com.metaphacts.repository.RepositoryManager - Linked default repository for all default DB operations is 'defaultEphedra'
+2026-01-02 15:55:40,479 INFO [main] com.metaphacts.repository.RepositoryManager - Skipping sending test queries to repositories: disabled
+2026-01-02 15:55:40,531 INFO [main] com.metaphacts.di.MainServletConfig - Indexing template pages
+2026-01-02 15:55:40,538 INFO [main] com.metaphacts.templates.index.TemplateIndexManager - Re-indexing platform template index.
+2026-01-02 15:55:40,733 INFO [main] com.metaphacts.config.NamespaceRegistry - Initalizing NamespaceRegistry.
+2026-01-02 15:55:40,733 INFO [main] com.metaphacts.config.NamespaceRegistry - Found namespaces in app "metaphactory"
+2026-01-02 15:55:44,043 INFO [main] com.metaphacts.templates.index.TemplateIndexManager - Update of platform template index completed. Duration: 3 seconds.
+2026-01-02 15:55:44,140 INFO [main] com.metaphacts.search.impl.DefaultSearchServiceManager - Creating SearchService of type metaphacts:graphdbSearch for repository default
+2026-01-02 15:55:44,154 INFO [main] com.metaphacts.search.impl.DefaultSearchServiceManager - Creating SearchService of type metaphacts:templateLookup for repository platformMetadata
+2026-01-02 15:55:44,206 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Loading LDP assets...
+2026-01-02 15:55:44,207 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - All LDP assets loading finished
+2026-01-02 15:55:44,220 INFO [main] com.metaphacts.pathfinder.impl.DefaultPathFinderServiceManager - Creating PathFinderService of type metaphacts:graphDBPathFinder for repository default
+2026-01-02 15:55:44,230 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager - Asset service has not been configured for assetStorage: no backing storage found.
+2026-01-02 15:55:44,231 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager - Asset service has not been configured: no backing storage for any of assetStorage
+2026-01-02 15:55:44,231 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager -  Asset service related functionality will not be available.
+2026-01-02 15:55:44,287 INFO [weld-worker-3] com.metaphacts.event.LoggingEventListener - Received async system event SystemStartupEvent, created at 2026-01-02T15:55:44.281149090Z
+2026-01-02 15:55:44,466 INFO [main] com.metaphacts.servlet.filter.MDCFilter - Init MDC Filter.
+2026-01-02 15:55:44,467 INFO [main] com.metaphacts.servlet.filter.HttpSecurityHeadersFilter - Initializing HTTP security headers filter.
+2026-01-02 15:55:44,884 INFO [main] com.metaphacts.rest.ContainerApplication - ContainerApplication: registering Swagger API as Container
+2026-01-02 15:55:45,039 INFO [main] com.metaphacts.rest.FormPersistenceApplication - FormPersistenceApplication: registering Swagger API as Form Persistence
+2026-01-02 15:55:45,202 INFO [main] com.metaphacts.rest.RestApplication - RestApplication: registering Swagger API as API
+2026-01-02 15:55:45,361 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Detected the following REST Extensions: []
+2026-01-02 15:55:45,362 INFO [main] com.metaphacts.rest.RestApplicationExtension - Trying to register the following RestExtensions: []
+2026-01-02 16:23:14,556 WARN [qtp1699679644-188] org.glassfish.jersey.servlet.WebComponent - A servlet request to the URI http://localhost:10214/rest/assets/delete?assetIri=https%3A%2F%2Fvocabularies.metaphacts.com%2Fmappings%2Ftest-vocab-to-test-vocab contains form parameters in the request body but the request body has been consumed by the servlet or a servlet filter accessing the request parameters. Only resource methods using @FormParam will work as expected. Resource methods consuming the request body by other means will not work as expected.
+2026-01-02 16:23:14,556 WARN [qtp1699679644-188] org.glassfish.jersey.servlet.WebComponent - A servlet request to the URI http://localhost:10214/rest/assets/delete?assetIri=https%3A%2F%2Fvocabularies.metaphacts.com%2Fmappings%2Ftest-vocab-to-test-vocab contains form parameters in the request body but the request body has been consumed by the servlet or a servlet filter accessing the request parameters. Only resource methods using @FormParam will work as expected. Resource methods consuming the request body by other means will not work as expected.
+2026-01-02 19:58:34,958 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository manager.
+2026-01-02 19:58:34,958 INFO [Thread-15] com.metaphacts.services.DefaultServiceManager - Trying to shutdown service manager.
+2026-01-02 19:58:34,966 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "namedGraphs".
+2026-01-02 19:58:34,967 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "lookup".
+2026-01-02 19:58:34,968 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "pathfinder".
+2026-01-02 19:58:34,968 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "keywordSearch".
+2026-01-02 19:58:34,968 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "label".
+2026-01-02 19:58:34,968 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "proxyToDefault".
+2026-01-02 19:58:34,969 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "tests".
+2026-01-02 19:58:34,972 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "entityLookup".
+2026-01-02 19:58:34,972 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "platformMetadata".
+2026-01-02 19:58:34,981 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "defaultEphedra".
+2026-01-02 19:58:34,982 WARN [Thread-11] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2026-01-02 19:58:35,032 INFO [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Shutting down repositories.
+2026-01-02 19:58:35,033 WARN [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2026-01-02 19:58:35,033 WARN [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Failed to unregister RepositoryManager shutdown hook: Shutdown in progress
+2026-01-02 19:58:35,033 INFO [JettyShutdownThread] com.metaphacts.services.DefaultServiceManager - Shutting down services.
+2026-01-02 19:58:35,033 WARN [JettyShutdownThread] com.metaphacts.services.DefaultServiceManager - Failed to unregister ServiceManager shutdown hook: Shutdown in progress
+2026-01-02 19:58:35,034 INFO [JettyShutdownThread] com.metaphacts.util.ExecutorManager - Shutting down executor manager
+2026-01-02 19:58:35,034 INFO [JettyShutdownThread] com.metaphacts.services.storage.MainPlatformStorage - Shutting main platform storage and managed child storages
+2026-01-02 19:58:35,043 INFO [JettyShutdownThread] com.metaphacts.di.MainServletConfig - Main platform servlet context in process of shutting down.
+2026-01-05 18:58:20,427 INFO [main] com.metaphacts.di.PlatformPluginExtension - before bean discovery
+2026-01-05 18:58:20,483 INFO [main] com.metaphacts.plugin.AppPluginManager - Loaded plugins: {}
+2026-01-05 18:58:21,266 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Adding internal storage 'metaphactory':
+2026-01-05 18:58:21,266 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Creating readonly storage 'metaphactory' with config type com.metaphacts.services.storage.file.ClassPathStorage$Config
+2026-01-05 18:58:21,272 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Runtime storage is not defined, creating one as mutable file storage at: /runtime-data
+2026-01-05 18:58:21,293 INFO [main] com.metaphacts.security.ShiroServletConfig - Adding authentication filters to filter chain: [authcBasic, authc]
+2026-01-05 18:58:21,300 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Installing plugin extensions...
+2026-01-05 18:58:21,300 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Initializing plugins...
+2026-01-05 18:58:21,300 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Starting plugins...
+2026-01-05 18:58:21,300 INFO [main] com.metaphacts.plugin.AppPluginManager - Initializing plugins...
+2026-01-05 18:58:21,300 INFO [main] com.metaphacts.plugin.AppPluginManager - Starting plugins...
+2026-01-05 18:58:21,300 INFO [main] com.metaphacts.plugin.AppPluginManager - Started plugins: []
+2026-01-05 18:58:21,300 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Started plugins: []
+2026-01-05 18:58:21,300 INFO [main] com.metaphacts.di.MainServletConfig - Main platform servlet context initialized.
+2026-01-05 18:58:24,366 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "namedGraphs"
+2026-01-05 18:58:24,377 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "namedGraphs" successfully initialized
+2026-01-05 18:58:24,377 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "lookup"
+2026-01-05 18:58:24,381 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "lookup" successfully initialized
+2026-01-05 18:58:24,381 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "pathfinder"
+2026-01-05 18:58:24,384 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "pathfinder" successfully initialized
+2026-01-05 18:58:24,384 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "default"
+2026-01-05 18:58:24,391 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "default" successfully initialized
+2026-01-05 18:58:24,391 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "assets"
+2026-01-05 18:58:24,423 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "assets" successfully initialized
+2026-01-05 18:58:24,423 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "tests"
+2026-01-05 18:58:24,425 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "tests" successfully initialized
+2026-01-05 18:58:24,425 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "entityLookup"
+2026-01-05 18:58:24,427 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "entityLookup" successfully initialized
+2026-01-05 18:58:24,427 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "keywordSearch"
+2026-01-05 18:58:24,429 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "keywordSearch" successfully initialized
+2026-01-05 18:58:24,429 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "platformMetadata"
+2026-01-05 18:58:24,462 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "platformMetadata" successfully initialized
+2026-01-05 18:58:24,462 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "label"
+2026-01-05 18:58:24,464 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "label" successfully initialized
+2026-01-05 18:58:24,464 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "defaultEphedra"
+2026-01-05 18:58:24,467 WARN [main] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2026-01-05 18:58:24,481 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "defaultEphedra" successfully initialized
+2026-01-05 18:58:24,482 INFO [main] com.metaphacts.repository.RepositoryManager - Linked default repository for all default DB operations is 'defaultEphedra'
+2026-01-05 18:58:24,482 INFO [main] com.metaphacts.repository.RepositoryManager - Skipping sending test queries to repositories: disabled
+2026-01-05 18:58:24,527 INFO [main] com.metaphacts.di.MainServletConfig - Indexing template pages
+2026-01-05 18:58:24,535 INFO [main] com.metaphacts.templates.index.TemplateIndexManager - Re-indexing platform template index.
+2026-01-05 18:58:24,745 INFO [main] com.metaphacts.config.NamespaceRegistry - Initalizing NamespaceRegistry.
+2026-01-05 18:58:24,746 INFO [main] com.metaphacts.config.NamespaceRegistry - Found namespaces in app "metaphactory"
+2026-01-05 18:58:28,191 INFO [main] com.metaphacts.templates.index.TemplateIndexManager - Update of platform template index completed. Duration: 3 seconds.
+2026-01-05 18:58:28,279 INFO [main] com.metaphacts.search.impl.DefaultSearchServiceManager - Creating SearchService of type metaphacts:graphdbSearch for repository default
+2026-01-05 18:58:28,294 INFO [main] com.metaphacts.search.impl.DefaultSearchServiceManager - Creating SearchService of type metaphacts:templateLookup for repository platformMetadata
+2026-01-05 18:58:28,369 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Loading LDP assets...
+2026-01-05 18:58:28,369 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Loading 2 LDP assets into the "assets" repository
+2026-01-05 18:58:28,382 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Read 2 assets. Loading into the repository...
+2026-01-05 18:58:28,402 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Selected to load: 0
+2026-01-05 18:58:28,406 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Loading finished.
+2026-01-05 18:58:28,406 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - All LDP assets loading finished
+2026-01-05 18:58:28,422 INFO [main] com.metaphacts.pathfinder.impl.DefaultPathFinderServiceManager - Creating PathFinderService of type metaphacts:graphDBPathFinder for repository default
+2026-01-05 18:58:28,474 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager - Asset service has not been configured for assetStorage: no backing storage found.
+2026-01-05 18:58:28,474 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager - Asset service has not been configured: no backing storage for any of assetStorage
+2026-01-05 18:58:28,475 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager -  Asset service related functionality will not be available.
+2026-01-05 18:58:28,542 INFO [weld-worker-5] com.metaphacts.event.LoggingEventListener - Received async system event SystemStartupEvent, created at 2026-01-05T18:58:28.536165257Z
+2026-01-05 18:58:28,712 INFO [main] com.metaphacts.servlet.filter.MDCFilter - Init MDC Filter.
+2026-01-05 18:58:28,713 INFO [main] com.metaphacts.servlet.filter.HttpSecurityHeadersFilter - Initializing HTTP security headers filter.
+2026-01-05 18:58:29,085 INFO [main] com.metaphacts.rest.ContainerApplication - ContainerApplication: registering Swagger API as Container
+2026-01-05 18:58:29,275 INFO [main] com.metaphacts.rest.FormPersistenceApplication - FormPersistenceApplication: registering Swagger API as Form Persistence
+2026-01-05 18:58:29,472 INFO [main] com.metaphacts.rest.RestApplication - RestApplication: registering Swagger API as API
+2026-01-05 18:58:29,677 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Detected the following REST Extensions: []
+2026-01-05 18:58:29,677 INFO [main] com.metaphacts.rest.RestApplicationExtension - Trying to register the following RestExtensions: []
+2026-01-05 21:12:57,240 INFO [qtp1699679644-325] com.metaphacts.repository.graphdb.GraphDBConnectorManager - No GraphDB connectors found in repository 'default' that can be used for optimized full text search. Falling back to SPARQL 1.1 regex based search. Refer to the GraphDB documentation for setting up a Connector that can be used for fulltext search.
+2026-01-05 21:46:37,849 INFO [Thread-16] com.metaphacts.services.DefaultServiceManager - Trying to shutdown service manager.
+2026-01-05 21:46:37,851 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository manager.
+2026-01-05 21:46:37,870 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "namedGraphs".
+2026-01-05 21:46:37,870 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "lookup".
+2026-01-05 21:46:37,870 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "pathfinder".
+2026-01-05 21:46:37,870 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "keywordSearch".
+2026-01-05 21:46:37,871 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "label".
+2026-01-05 21:46:37,871 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "proxyToDefault".
+2026-01-05 21:46:37,871 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "tests".
+2026-01-05 21:46:37,872 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "entityLookup".
+2026-01-05 21:46:37,872 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "platformMetadata".
+2026-01-05 21:46:37,889 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "defaultEphedra".
+2026-01-05 21:46:37,892 WARN [Thread-12] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2026-01-05 21:46:37,982 INFO [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Shutting down repositories.
+2026-01-05 21:46:37,983 WARN [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2026-01-05 21:46:37,983 WARN [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Failed to unregister RepositoryManager shutdown hook: Shutdown in progress
+2026-01-05 21:46:37,983 INFO [JettyShutdownThread] com.metaphacts.services.DefaultServiceManager - Shutting down services.
+2026-01-05 21:46:37,983 WARN [JettyShutdownThread] com.metaphacts.services.DefaultServiceManager - Failed to unregister ServiceManager shutdown hook: Shutdown in progress
+2026-01-05 21:46:37,984 INFO [JettyShutdownThread] com.metaphacts.services.storage.MainPlatformStorage - Shutting main platform storage and managed child storages
+2026-01-05 21:46:38,000 INFO [JettyShutdownThread] com.metaphacts.di.MainServletConfig - Main platform servlet context in process of shutting down.
+2026-01-06 14:49:45,955 INFO [main] com.metaphacts.di.PlatformPluginExtension - before bean discovery
+2026-01-06 14:49:45,992 INFO [main] com.metaphacts.plugin.AppPluginManager - Loaded plugins: {}
+2026-01-06 14:49:46,764 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Adding internal storage 'metaphactory':
+2026-01-06 14:49:46,764 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Creating readonly storage 'metaphactory' with config type com.metaphacts.services.storage.file.ClassPathStorage$Config
+2026-01-06 14:49:46,770 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Runtime storage is not defined, creating one as mutable file storage at: /runtime-data
+2026-01-06 14:49:46,792 INFO [main] com.metaphacts.security.ShiroServletConfig - Adding authentication filters to filter chain: [authcBasic, authc]
+2026-01-06 14:49:46,798 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Installing plugin extensions...
+2026-01-06 14:49:46,799 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Initializing plugins...
+2026-01-06 14:49:46,799 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Starting plugins...
+2026-01-06 14:49:46,799 INFO [main] com.metaphacts.plugin.AppPluginManager - Initializing plugins...
+2026-01-06 14:49:46,799 INFO [main] com.metaphacts.plugin.AppPluginManager - Starting plugins...
+2026-01-06 14:49:46,799 INFO [main] com.metaphacts.plugin.AppPluginManager - Started plugins: []
+2026-01-06 14:49:46,799 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Started plugins: []
+2026-01-06 14:49:46,799 INFO [main] com.metaphacts.di.MainServletConfig - Main platform servlet context initialized.
+2026-01-06 14:49:50,022 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "namedGraphs"
+2026-01-06 14:49:50,037 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "namedGraphs" successfully initialized
+2026-01-06 14:49:50,038 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "lookup"
+2026-01-06 14:49:50,043 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "lookup" successfully initialized
+2026-01-06 14:49:50,044 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "pathfinder"
+2026-01-06 14:49:50,047 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "pathfinder" successfully initialized
+2026-01-06 14:49:50,047 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "default"
+2026-01-06 14:49:50,055 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "default" successfully initialized
+2026-01-06 14:49:50,056 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "assets"
+2026-01-06 14:49:50,100 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "assets" successfully initialized
+2026-01-06 14:49:50,100 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "tests"
+2026-01-06 14:49:50,103 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "tests" successfully initialized
+2026-01-06 14:49:50,103 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "entityLookup"
+2026-01-06 14:49:50,105 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "entityLookup" successfully initialized
+2026-01-06 14:49:50,105 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "keywordSearch"
+2026-01-06 14:49:50,107 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "keywordSearch" successfully initialized
+2026-01-06 14:49:50,107 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "platformMetadata"
+2026-01-06 14:49:50,151 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "platformMetadata" successfully initialized
+2026-01-06 14:49:50,152 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "label"
+2026-01-06 14:49:50,155 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "label" successfully initialized
+2026-01-06 14:49:50,156 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "defaultEphedra"
+2026-01-06 14:49:50,161 WARN [main] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2026-01-06 14:49:50,180 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "defaultEphedra" successfully initialized
+2026-01-06 14:49:50,180 INFO [main] com.metaphacts.repository.RepositoryManager - Linked default repository for all default DB operations is 'defaultEphedra'
+2026-01-06 14:49:50,181 INFO [main] com.metaphacts.repository.RepositoryManager - Skipping sending test queries to repositories: disabled
+2026-01-06 14:49:50,245 INFO [main] com.metaphacts.di.MainServletConfig - Indexing template pages
+2026-01-06 14:49:50,256 INFO [main] com.metaphacts.templates.index.TemplateIndexManager - Re-indexing platform template index.
+2026-01-06 14:49:50,483 INFO [main] com.metaphacts.config.NamespaceRegistry - Initalizing NamespaceRegistry.
+2026-01-06 14:49:50,483 INFO [main] com.metaphacts.config.NamespaceRegistry - Found namespaces in app "metaphactory"
+2026-01-06 14:49:53,851 INFO [main] com.metaphacts.templates.index.TemplateIndexManager - Update of platform template index completed. Duration: 3 seconds.
+2026-01-06 14:49:53,949 INFO [main] com.metaphacts.search.impl.DefaultSearchServiceManager - Creating SearchService of type metaphacts:graphdbSearch for repository default
+2026-01-06 14:49:53,965 INFO [main] com.metaphacts.search.impl.DefaultSearchServiceManager - Creating SearchService of type metaphacts:templateLookup for repository platformMetadata
+2026-01-06 14:49:54,056 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Loading LDP assets...
+2026-01-06 14:49:54,057 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Loading 2 LDP assets into the "assets" repository
+2026-01-06 14:49:54,070 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Read 2 assets. Loading into the repository...
+2026-01-06 14:49:54,088 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Selected to load: 0
+2026-01-06 14:49:54,093 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Loading finished.
+2026-01-06 14:49:54,093 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - All LDP assets loading finished
+2026-01-06 14:49:54,111 INFO [main] com.metaphacts.pathfinder.impl.DefaultPathFinderServiceManager - Creating PathFinderService of type metaphacts:graphDBPathFinder for repository default
+2026-01-06 14:49:54,128 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager - Asset service has not been configured for assetStorage: no backing storage found.
+2026-01-06 14:49:54,128 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager - Asset service has not been configured: no backing storage for any of assetStorage
+2026-01-06 14:49:54,128 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager -  Asset service related functionality will not be available.
+2026-01-06 14:49:54,222 INFO [weld-worker-4] com.metaphacts.event.LoggingEventListener - Received async system event SystemStartupEvent, created at 2026-01-06T14:49:54.214531215Z
+2026-01-06 14:49:54,424 INFO [main] com.metaphacts.servlet.filter.MDCFilter - Init MDC Filter.
+2026-01-06 14:49:54,425 INFO [main] com.metaphacts.servlet.filter.HttpSecurityHeadersFilter - Initializing HTTP security headers filter.
+2026-01-06 14:49:54,936 INFO [main] com.metaphacts.rest.ContainerApplication - ContainerApplication: registering Swagger API as Container
+2026-01-06 14:49:55,143 INFO [main] com.metaphacts.rest.FormPersistenceApplication - FormPersistenceApplication: registering Swagger API as Form Persistence
+2026-01-06 14:49:55,384 INFO [main] com.metaphacts.rest.RestApplication - RestApplication: registering Swagger API as API
+2026-01-06 14:49:55,623 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Detected the following REST Extensions: []
+2026-01-06 14:49:55,623 INFO [main] com.metaphacts.rest.RestApplicationExtension - Trying to register the following RestExtensions: []
+2026-01-06 16:27:02,401 INFO [qtp1699679644-296] com.metaphacts.repository.graphdb.GraphDBConnectorManager - No GraphDB connectors found in repository 'default' that can be used for optimized full text search. Falling back to SPARQL 1.1 regex based search. Refer to the GraphDB documentation for setting up a Connector that can be used for fulltext search.
+2026-01-06 22:24:34,637 INFO [Thread-16] com.metaphacts.services.DefaultServiceManager - Trying to shutdown service manager.
+2026-01-06 22:24:34,637 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository manager.
+2026-01-06 22:24:34,642 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "namedGraphs".
+2026-01-06 22:24:34,643 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "lookup".
+2026-01-06 22:24:34,643 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "pathfinder".
+2026-01-06 22:24:34,643 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "keywordSearch".
+2026-01-06 22:24:34,644 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "label".
+2026-01-06 22:24:34,644 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "proxyToDefault".
+2026-01-06 22:24:34,644 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "tests".
+2026-01-06 22:24:34,649 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "entityLookup".
+2026-01-06 22:24:34,649 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "platformMetadata".
+2026-01-06 22:24:34,665 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "defaultEphedra".
+2026-01-06 22:24:34,668 WARN [Thread-12] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2026-01-06 22:24:34,752 INFO [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Shutting down repositories.
+2026-01-06 22:24:34,752 WARN [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2026-01-06 22:24:34,752 WARN [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Failed to unregister RepositoryManager shutdown hook: Shutdown in progress
+2026-01-06 22:24:34,753 INFO [JettyShutdownThread] com.metaphacts.services.DefaultServiceManager - Shutting down services.
+2026-01-06 22:24:34,753 WARN [JettyShutdownThread] com.metaphacts.services.DefaultServiceManager - Failed to unregister ServiceManager shutdown hook: Shutdown in progress
+2026-01-06 22:24:34,753 INFO [JettyShutdownThread] com.metaphacts.util.ExecutorManager - Shutting down executor manager
+2026-01-06 22:24:34,754 INFO [JettyShutdownThread] com.metaphacts.services.storage.MainPlatformStorage - Shutting main platform storage and managed child storages
+2026-01-06 22:24:34,763 INFO [JettyShutdownThread] com.metaphacts.di.MainServletConfig - Main platform servlet context in process of shutting down.
+2026-01-07 15:51:40,621 INFO [main] com.metaphacts.di.PlatformPluginExtension - before bean discovery
+2026-01-07 15:51:40,665 INFO [main] com.metaphacts.plugin.AppPluginManager - Loaded plugins: {}
+2026-01-07 15:51:41,449 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Adding internal storage 'metaphactory':
+2026-01-07 15:51:41,449 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Creating readonly storage 'metaphactory' with config type com.metaphacts.services.storage.file.ClassPathStorage$Config
+2026-01-07 15:51:41,454 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Runtime storage is not defined, creating one as mutable file storage at: /runtime-data
+2026-01-07 15:51:41,477 INFO [main] com.metaphacts.security.ShiroServletConfig - Adding authentication filters to filter chain: [authcBasic, authc]
+2026-01-07 15:51:41,483 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Installing plugin extensions...
+2026-01-07 15:51:41,484 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Initializing plugins...
+2026-01-07 15:51:41,484 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Starting plugins...
+2026-01-07 15:51:41,484 INFO [main] com.metaphacts.plugin.AppPluginManager - Initializing plugins...
+2026-01-07 15:51:41,484 INFO [main] com.metaphacts.plugin.AppPluginManager - Starting plugins...
+2026-01-07 15:51:41,484 INFO [main] com.metaphacts.plugin.AppPluginManager - Started plugins: []
+2026-01-07 15:51:41,484 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Started plugins: []
+2026-01-07 15:51:41,484 INFO [main] com.metaphacts.di.MainServletConfig - Main platform servlet context initialized.
+2026-01-07 15:51:44,839 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "namedGraphs"
+2026-01-07 15:51:44,852 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "namedGraphs" successfully initialized
+2026-01-07 15:51:44,853 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "lookup"
+2026-01-07 15:51:44,857 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "lookup" successfully initialized
+2026-01-07 15:51:44,857 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "pathfinder"
+2026-01-07 15:51:44,859 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "pathfinder" successfully initialized
+2026-01-07 15:51:44,859 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "default"
+2026-01-07 15:51:44,866 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "default" successfully initialized
+2026-01-07 15:51:44,867 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "assets"
+2026-01-07 15:51:44,907 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "assets" successfully initialized
+2026-01-07 15:51:44,907 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "tests"
+2026-01-07 15:51:44,911 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "tests" successfully initialized
+2026-01-07 15:51:44,912 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "entityLookup"
+2026-01-07 15:51:44,914 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "entityLookup" successfully initialized
+2026-01-07 15:51:44,914 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "keywordSearch"
+2026-01-07 15:51:44,916 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "keywordSearch" successfully initialized
+2026-01-07 15:51:44,916 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "platformMetadata"
+2026-01-07 15:51:44,953 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "platformMetadata" successfully initialized
+2026-01-07 15:51:44,953 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "label"
+2026-01-07 15:51:44,955 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "label" successfully initialized
+2026-01-07 15:51:44,955 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "defaultEphedra"
+2026-01-07 15:51:44,959 WARN [main] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2026-01-07 15:51:44,978 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "defaultEphedra" successfully initialized
+2026-01-07 15:51:44,978 INFO [main] com.metaphacts.repository.RepositoryManager - Linked default repository for all default DB operations is 'defaultEphedra'
+2026-01-07 15:51:44,979 INFO [main] com.metaphacts.repository.RepositoryManager - Skipping sending test queries to repositories: disabled
+2026-01-07 15:51:45,122 INFO [main] com.metaphacts.di.MainServletConfig - Indexing template pages
+2026-01-07 15:51:45,138 INFO [main] com.metaphacts.templates.index.TemplateIndexManager - Re-indexing platform template index.
+2026-01-07 15:51:45,407 INFO [main] com.metaphacts.config.NamespaceRegistry - Initalizing NamespaceRegistry.
+2026-01-07 15:51:45,408 INFO [main] com.metaphacts.config.NamespaceRegistry - Found namespaces in app "metaphactory"
+2026-01-07 15:51:48,766 INFO [main] com.metaphacts.templates.index.TemplateIndexManager - Update of platform template index completed. Duration: 3 seconds.
+2026-01-07 15:51:48,910 INFO [main] com.metaphacts.search.impl.DefaultSearchServiceManager - Creating SearchService of type metaphacts:graphdbSearch for repository default
+2026-01-07 15:51:48,926 INFO [main] com.metaphacts.search.impl.DefaultSearchServiceManager - Creating SearchService of type metaphacts:templateLookup for repository platformMetadata
+2026-01-07 15:51:48,997 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Loading LDP assets...
+2026-01-07 15:51:48,998 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Loading 3 LDP assets into the "assets" repository
+2026-01-07 15:51:49,011 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Read 3 assets. Loading into the repository...
+2026-01-07 15:51:49,038 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Selected to load: 0
+2026-01-07 15:51:49,043 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Loading finished.
+2026-01-07 15:51:49,043 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - All LDP assets loading finished
+2026-01-07 15:51:49,052 INFO [main] com.metaphacts.pathfinder.impl.DefaultPathFinderServiceManager - Creating PathFinderService of type metaphacts:graphDBPathFinder for repository default
+2026-01-07 15:51:49,088 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager - Asset service has not been configured for assetStorage: no backing storage found.
+2026-01-07 15:51:49,088 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager - Asset service has not been configured: no backing storage for any of assetStorage
+2026-01-07 15:51:49,088 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager -  Asset service related functionality will not be available.
+2026-01-07 15:51:49,155 INFO [weld-worker-3] com.metaphacts.event.LoggingEventListener - Received async system event SystemStartupEvent, created at 2026-01-07T15:51:49.147399257Z
+2026-01-07 15:51:49,359 INFO [main] com.metaphacts.servlet.filter.MDCFilter - Init MDC Filter.
+2026-01-07 15:51:49,362 INFO [main] com.metaphacts.servlet.filter.HttpSecurityHeadersFilter - Initializing HTTP security headers filter.
+2026-01-07 15:51:49,815 INFO [main] com.metaphacts.rest.ContainerApplication - ContainerApplication: registering Swagger API as Container
+2026-01-07 15:51:50,001 INFO [main] com.metaphacts.rest.FormPersistenceApplication - FormPersistenceApplication: registering Swagger API as Form Persistence
+2026-01-07 15:51:50,179 INFO [main] com.metaphacts.rest.RestApplication - RestApplication: registering Swagger API as API
+2026-01-07 15:51:50,349 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Detected the following REST Extensions: []
+2026-01-07 15:51:50,350 INFO [main] com.metaphacts.rest.RestApplicationExtension - Trying to register the following RestExtensions: []
+2026-01-07 19:45:38,184 INFO [qtp1699679644-257] com.metaphacts.repository.graphdb.GraphDBConnectorManager - No GraphDB connectors found in repository 'default' that can be used for optimized full text search. Falling back to SPARQL 1.1 regex based search. Refer to the GraphDB documentation for setting up a Connector that can be used for fulltext search.
+2026-01-07 20:53:17,794 WARN [qtp1699679644-391] com.metaphacts.rest.DefaultExceptionMapper - Unhandled error during web request: Cannot get storage for unknown appId = "null"
+2026-01-07 23:09:29,575 INFO [Thread-15] com.metaphacts.services.DefaultServiceManager - Trying to shutdown service manager.
+2026-01-07 23:09:29,576 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository manager.
+2026-01-07 23:09:29,580 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "namedGraphs".
+2026-01-07 23:09:29,581 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "lookup".
+2026-01-07 23:09:29,583 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "pathfinder".
+2026-01-07 23:09:29,583 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "keywordSearch".
+2026-01-07 23:09:29,584 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "label".
+2026-01-07 23:09:29,584 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "proxyToDefault".
+2026-01-07 23:09:29,586 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "tests".
+2026-01-07 23:09:29,596 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "entityLookup".
+2026-01-07 23:09:29,596 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "platformMetadata".
+2026-01-07 23:09:29,604 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "defaultEphedra".
+2026-01-07 23:09:29,606 WARN [Thread-11] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2026-01-07 23:09:29,656 INFO [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Shutting down repositories.
+2026-01-07 23:09:29,656 WARN [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2026-01-07 23:09:29,656 WARN [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Failed to unregister RepositoryManager shutdown hook: Shutdown in progress
+2026-01-07 23:09:29,656 INFO [JettyShutdownThread] com.metaphacts.services.DefaultServiceManager - Shutting down services.
+2026-01-07 23:09:29,657 WARN [JettyShutdownThread] com.metaphacts.services.DefaultServiceManager - Failed to unregister ServiceManager shutdown hook: Shutdown in progress
+2026-01-07 23:09:29,657 INFO [JettyShutdownThread] com.metaphacts.util.ExecutorManager - Shutting down executor manager
+2026-01-07 23:09:29,658 INFO [JettyShutdownThread] com.metaphacts.services.storage.MainPlatformStorage - Shutting main platform storage and managed child storages
+2026-01-07 23:09:29,666 INFO [JettyShutdownThread] com.metaphacts.di.MainServletConfig - Main platform servlet context in process of shutting down.
+2026-01-08 15:16:24,675 INFO [main] com.metaphacts.di.PlatformPluginExtension - before bean discovery
+2026-01-08 15:16:24,717 INFO [main] com.metaphacts.plugin.AppPluginManager - Loaded plugins: {}
+2026-01-08 15:16:25,441 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Adding internal storage 'metaphactory':
+2026-01-08 15:16:25,441 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Creating readonly storage 'metaphactory' with config type com.metaphacts.services.storage.file.ClassPathStorage$Config
+2026-01-08 15:16:25,446 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Runtime storage is not defined, creating one as mutable file storage at: /runtime-data
+2026-01-08 15:16:25,469 INFO [main] com.metaphacts.security.ShiroServletConfig - Adding authentication filters to filter chain: [authcBasic, authc]
+2026-01-08 15:16:25,475 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Installing plugin extensions...
+2026-01-08 15:16:25,475 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Initializing plugins...
+2026-01-08 15:16:25,475 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Starting plugins...
+2026-01-08 15:16:25,475 INFO [main] com.metaphacts.plugin.AppPluginManager - Initializing plugins...
+2026-01-08 15:16:25,475 INFO [main] com.metaphacts.plugin.AppPluginManager - Starting plugins...
+2026-01-08 15:16:25,476 INFO [main] com.metaphacts.plugin.AppPluginManager - Started plugins: []
+2026-01-08 15:16:25,476 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Started plugins: []
+2026-01-08 15:16:25,476 INFO [main] com.metaphacts.di.MainServletConfig - Main platform servlet context initialized.
+2026-01-08 15:16:28,421 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "namedGraphs"
+2026-01-08 15:16:28,431 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "namedGraphs" successfully initialized
+2026-01-08 15:16:28,432 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "lookup"
+2026-01-08 15:16:28,436 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "lookup" successfully initialized
+2026-01-08 15:16:28,436 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "pathfinder"
+2026-01-08 15:16:28,438 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "pathfinder" successfully initialized
+2026-01-08 15:16:28,438 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "default"
+2026-01-08 15:16:28,445 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "default" successfully initialized
+2026-01-08 15:16:28,446 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "assets"
+2026-01-08 15:16:28,480 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "assets" successfully initialized
+2026-01-08 15:16:28,481 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "tests"
+2026-01-08 15:16:28,485 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "tests" successfully initialized
+2026-01-08 15:16:28,485 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "entityLookup"
+2026-01-08 15:16:28,487 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "entityLookup" successfully initialized
+2026-01-08 15:16:28,487 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "keywordSearch"
+2026-01-08 15:16:28,489 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "keywordSearch" successfully initialized
+2026-01-08 15:16:28,489 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "platformMetadata"
+2026-01-08 15:16:28,519 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "platformMetadata" successfully initialized
+2026-01-08 15:16:28,520 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "label"
+2026-01-08 15:16:28,522 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "label" successfully initialized
+2026-01-08 15:16:28,522 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "defaultEphedra"
+2026-01-08 15:16:28,525 WARN [main] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2026-01-08 15:16:28,541 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "defaultEphedra" successfully initialized
+2026-01-08 15:16:28,542 INFO [main] com.metaphacts.repository.RepositoryManager - Linked default repository for all default DB operations is 'defaultEphedra'
+2026-01-08 15:16:28,542 INFO [main] com.metaphacts.repository.RepositoryManager - Skipping sending test queries to repositories: disabled
+2026-01-08 15:16:28,597 INFO [main] com.metaphacts.di.MainServletConfig - Indexing template pages
+2026-01-08 15:16:28,605 INFO [main] com.metaphacts.templates.index.TemplateIndexManager - Re-indexing platform template index.
+2026-01-08 15:16:28,834 INFO [main] com.metaphacts.config.NamespaceRegistry - Initalizing NamespaceRegistry.
+2026-01-08 15:16:28,835 INFO [main] com.metaphacts.config.NamespaceRegistry - Found namespaces in app "metaphactory"
+2026-01-08 15:16:31,863 INFO [main] com.metaphacts.templates.index.TemplateIndexManager - Update of platform template index completed. Duration: 3 seconds.
+2026-01-08 15:16:31,932 INFO [main] com.metaphacts.search.impl.DefaultSearchServiceManager - Creating SearchService of type metaphacts:graphdbSearch for repository default
+2026-01-08 15:16:31,950 INFO [main] com.metaphacts.search.impl.DefaultSearchServiceManager - Creating SearchService of type metaphacts:templateLookup for repository platformMetadata
+2026-01-08 15:16:32,000 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Loading LDP assets...
+2026-01-08 15:16:32,000 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Loading 3 LDP assets into the "assets" repository
+2026-01-08 15:16:32,013 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Read 3 assets. Loading into the repository...
+2026-01-08 15:16:32,028 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Selected to load: 0
+2026-01-08 15:16:32,032 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Loading finished.
+2026-01-08 15:16:32,032 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - All LDP assets loading finished
+2026-01-08 15:16:32,044 INFO [main] com.metaphacts.pathfinder.impl.DefaultPathFinderServiceManager - Creating PathFinderService of type metaphacts:graphDBPathFinder for repository default
+2026-01-08 15:16:32,067 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager - Asset service has not been configured for assetStorage: no backing storage found.
+2026-01-08 15:16:32,067 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager - Asset service has not been configured: no backing storage for any of assetStorage
+2026-01-08 15:16:32,067 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager -  Asset service related functionality will not be available.
+2026-01-08 15:16:32,146 INFO [weld-worker-7] com.metaphacts.event.LoggingEventListener - Received async system event SystemStartupEvent, created at 2026-01-08T15:16:32.137484423Z
+2026-01-08 15:16:32,296 INFO [main] com.metaphacts.servlet.filter.MDCFilter - Init MDC Filter.
+2026-01-08 15:16:32,297 INFO [main] com.metaphacts.servlet.filter.HttpSecurityHeadersFilter - Initializing HTTP security headers filter.
+2026-01-08 15:16:32,648 INFO [main] com.metaphacts.rest.ContainerApplication - ContainerApplication: registering Swagger API as Container
+2026-01-08 15:16:32,794 INFO [main] com.metaphacts.rest.FormPersistenceApplication - FormPersistenceApplication: registering Swagger API as Form Persistence
+2026-01-08 15:16:32,967 INFO [main] com.metaphacts.rest.RestApplication - RestApplication: registering Swagger API as API
+2026-01-08 15:16:33,105 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Detected the following REST Extensions: []
+2026-01-08 15:16:33,106 INFO [main] com.metaphacts.rest.RestApplicationExtension - Trying to register the following RestExtensions: []
+2026-01-08 15:26:37,391 INFO [qtp1699679644-24] com.metaphacts.repository.graphdb.GraphDBConnectorManager - No GraphDB connectors found in repository 'default' that can be used for optimized full text search. Falling back to SPARQL 1.1 regex based search. Refer to the GraphDB documentation for setting up a Connector that can be used for fulltext search.
+2026-01-08 22:11:54,259 INFO [qtp1699679644-561] com.metaphacts.repository.graphdb.GraphDBConnectorManager - No GraphDB connectors found in repository 'default' that can be used for optimized full text search. Falling back to SPARQL 1.1 regex based search. Refer to the GraphDB documentation for setting up a Connector that can be used for fulltext search.
+2026-01-08 22:31:43,402 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository manager.
+2026-01-08 22:31:43,411 INFO [Thread-16] com.metaphacts.services.DefaultServiceManager - Trying to shutdown service manager.
+2026-01-08 22:31:43,415 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "namedGraphs".
+2026-01-08 22:31:43,415 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "lookup".
+2026-01-08 22:31:43,415 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "pathfinder".
+2026-01-08 22:31:43,420 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "keywordSearch".
+2026-01-08 22:31:43,421 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "label".
+2026-01-08 22:31:43,421 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "proxyToDefault".
+2026-01-08 22:31:43,427 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "tests".
+2026-01-08 22:31:43,437 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "entityLookup".
+2026-01-08 22:31:43,437 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "platformMetadata".
+2026-01-08 22:31:43,454 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "defaultEphedra".
+2026-01-08 22:31:43,456 WARN [Thread-12] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2026-01-08 22:31:43,585 INFO [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Shutting down repositories.
+2026-01-08 22:31:43,585 WARN [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2026-01-08 22:31:43,585 WARN [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Failed to unregister RepositoryManager shutdown hook: Shutdown in progress
+2026-01-08 22:31:43,586 INFO [JettyShutdownThread] com.metaphacts.services.DefaultServiceManager - Shutting down services.
+2026-01-08 22:31:43,587 WARN [JettyShutdownThread] com.metaphacts.services.DefaultServiceManager - Failed to unregister ServiceManager shutdown hook: Shutdown in progress
+2026-01-08 22:31:43,589 INFO [JettyShutdownThread] com.metaphacts.services.storage.MainPlatformStorage - Shutting main platform storage and managed child storages
+2026-01-08 22:31:43,608 INFO [JettyShutdownThread] com.metaphacts.di.MainServletConfig - Main platform servlet context in process of shutting down.
+2026-01-09 14:42:51,347 INFO [main] com.metaphacts.di.PlatformPluginExtension - before bean discovery
+2026-01-09 14:42:51,389 INFO [main] com.metaphacts.plugin.AppPluginManager - Loaded plugins: {}
+2026-01-09 14:42:52,157 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Adding internal storage 'metaphactory':
+2026-01-09 14:42:52,157 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Creating readonly storage 'metaphactory' with config type com.metaphacts.services.storage.file.ClassPathStorage$Config
+2026-01-09 14:42:52,164 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Runtime storage is not defined, creating one as mutable file storage at: /runtime-data
+2026-01-09 14:42:52,187 INFO [main] com.metaphacts.security.ShiroServletConfig - Adding authentication filters to filter chain: [authcBasic, authc]
+2026-01-09 14:42:52,195 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Installing plugin extensions...
+2026-01-09 14:42:52,196 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Initializing plugins...
+2026-01-09 14:42:52,196 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Starting plugins...
+2026-01-09 14:42:52,196 INFO [main] com.metaphacts.plugin.AppPluginManager - Initializing plugins...
+2026-01-09 14:42:52,196 INFO [main] com.metaphacts.plugin.AppPluginManager - Starting plugins...
+2026-01-09 14:42:52,196 INFO [main] com.metaphacts.plugin.AppPluginManager - Started plugins: []
+2026-01-09 14:42:52,196 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Started plugins: []
+2026-01-09 14:42:52,196 INFO [main] com.metaphacts.di.MainServletConfig - Main platform servlet context initialized.
+2026-01-09 14:42:55,651 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "namedGraphs"
+2026-01-09 14:42:55,666 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "namedGraphs" successfully initialized
+2026-01-09 14:42:55,666 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "lookup"
+2026-01-09 14:42:55,671 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "lookup" successfully initialized
+2026-01-09 14:42:55,671 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "pathfinder"
+2026-01-09 14:42:55,677 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "pathfinder" successfully initialized
+2026-01-09 14:42:55,677 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "default"
+2026-01-09 14:42:55,688 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "default" successfully initialized
+2026-01-09 14:42:55,689 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "assets"
+2026-01-09 14:42:55,754 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "assets" successfully initialized
+2026-01-09 14:42:55,755 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "tests"
+2026-01-09 14:42:55,760 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "tests" successfully initialized
+2026-01-09 14:42:55,760 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "entityLookup"
+2026-01-09 14:42:55,763 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "entityLookup" successfully initialized
+2026-01-09 14:42:55,763 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "keywordSearch"
+2026-01-09 14:42:55,765 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "keywordSearch" successfully initialized
+2026-01-09 14:42:55,765 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "platformMetadata"
+2026-01-09 14:42:55,817 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "platformMetadata" successfully initialized
+2026-01-09 14:42:55,817 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "label"
+2026-01-09 14:42:55,819 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "label" successfully initialized
+2026-01-09 14:42:55,819 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "defaultEphedra"
+2026-01-09 14:42:55,823 WARN [main] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2026-01-09 14:42:55,841 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "defaultEphedra" successfully initialized
+2026-01-09 14:42:55,842 INFO [main] com.metaphacts.repository.RepositoryManager - Linked default repository for all default DB operations is 'defaultEphedra'
+2026-01-09 14:42:55,842 INFO [main] com.metaphacts.repository.RepositoryManager - Skipping sending test queries to repositories: disabled
+2026-01-09 14:42:55,910 INFO [main] com.metaphacts.di.MainServletConfig - Indexing template pages
+2026-01-09 14:42:55,919 INFO [main] com.metaphacts.templates.index.TemplateIndexManager - Re-indexing platform template index.
+2026-01-09 14:42:56,109 INFO [main] com.metaphacts.config.NamespaceRegistry - Initalizing NamespaceRegistry.
+2026-01-09 14:42:56,109 INFO [main] com.metaphacts.config.NamespaceRegistry - Found namespaces in app "metaphactory"
+2026-01-09 14:42:59,719 INFO [main] com.metaphacts.templates.index.TemplateIndexManager - Update of platform template index completed. Duration: 3 seconds.
+2026-01-09 14:42:59,823 INFO [main] com.metaphacts.search.impl.DefaultSearchServiceManager - Creating SearchService of type metaphacts:graphdbSearch for repository default
+2026-01-09 14:42:59,836 INFO [main] com.metaphacts.search.impl.DefaultSearchServiceManager - Creating SearchService of type metaphacts:templateLookup for repository platformMetadata
+2026-01-09 14:42:59,888 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Loading LDP assets...
+2026-01-09 14:42:59,889 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Loading 3 LDP assets into the "assets" repository
+2026-01-09 14:42:59,900 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Read 3 assets. Loading into the repository...
+2026-01-09 14:42:59,921 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Selected to load: 0
+2026-01-09 14:42:59,925 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Loading finished.
+2026-01-09 14:42:59,925 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - All LDP assets loading finished
+2026-01-09 14:42:59,932 INFO [main] com.metaphacts.pathfinder.impl.DefaultPathFinderServiceManager - Creating PathFinderService of type metaphacts:graphDBPathFinder for repository default
+2026-01-09 14:42:59,949 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager - Asset service has not been configured for assetStorage: no backing storage found.
+2026-01-09 14:42:59,950 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager - Asset service has not been configured: no backing storage for any of assetStorage
+2026-01-09 14:42:59,950 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager -  Asset service related functionality will not be available.
+2026-01-09 14:43:00,033 INFO [weld-worker-5] com.metaphacts.event.LoggingEventListener - Received async system event SystemStartupEvent, created at 2026-01-09T14:43:00.027186674Z
+2026-01-09 14:43:00,221 INFO [main] com.metaphacts.servlet.filter.MDCFilter - Init MDC Filter.
+2026-01-09 14:43:00,224 INFO [main] com.metaphacts.servlet.filter.HttpSecurityHeadersFilter - Initializing HTTP security headers filter.
+2026-01-09 14:43:00,638 INFO [main] com.metaphacts.rest.ContainerApplication - ContainerApplication: registering Swagger API as Container
+2026-01-09 14:43:00,820 INFO [main] com.metaphacts.rest.FormPersistenceApplication - FormPersistenceApplication: registering Swagger API as Form Persistence
+2026-01-09 14:43:01,064 INFO [main] com.metaphacts.rest.RestApplication - RestApplication: registering Swagger API as API
+2026-01-09 14:43:01,261 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Detected the following REST Extensions: []
+2026-01-09 14:43:01,261 INFO [main] com.metaphacts.rest.RestApplicationExtension - Trying to register the following RestExtensions: []
+2026-01-09 14:52:39,426 INFO [Union Scheduler-1] com.metaphacts.repository.graphdb.GraphDBConnectorManager - No GraphDB connectors found in repository 'default' that can be used for optimized full text search. Falling back to SPARQL 1.1 regex based search. Refer to the GraphDB documentation for setting up a Connector that can be used for fulltext search.
+2026-01-09 22:31:34,426 INFO [Thread-15] com.metaphacts.services.DefaultServiceManager - Trying to shutdown service manager.
+2026-01-09 22:31:34,425 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository manager.
+2026-01-09 22:31:34,431 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "namedGraphs".
+2026-01-09 22:31:34,432 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "lookup".
+2026-01-09 22:31:34,432 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "pathfinder".
+2026-01-09 22:31:34,432 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "keywordSearch".
+2026-01-09 22:31:34,432 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "label".
+2026-01-09 22:31:34,432 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "proxyToDefault".
+2026-01-09 22:31:34,433 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "tests".
+2026-01-09 22:31:34,435 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "entityLookup".
+2026-01-09 22:31:34,435 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "platformMetadata".
+2026-01-09 22:31:34,454 INFO [Thread-11] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "defaultEphedra".
+2026-01-09 22:31:34,456 WARN [Thread-11] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2026-01-09 22:31:34,525 INFO [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Shutting down repositories.
+2026-01-09 22:31:34,526 WARN [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2026-01-09 22:31:34,526 WARN [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Failed to unregister RepositoryManager shutdown hook: Shutdown in progress
+2026-01-09 22:31:34,526 INFO [JettyShutdownThread] com.metaphacts.services.DefaultServiceManager - Shutting down services.
+2026-01-09 22:31:34,526 WARN [JettyShutdownThread] com.metaphacts.services.DefaultServiceManager - Failed to unregister ServiceManager shutdown hook: Shutdown in progress
+2026-01-09 22:31:34,527 INFO [JettyShutdownThread] com.metaphacts.services.storage.MainPlatformStorage - Shutting main platform storage and managed child storages
+2026-01-09 22:31:34,541 INFO [JettyShutdownThread] com.metaphacts.di.MainServletConfig - Main platform servlet context in process of shutting down.
+2026-01-12 18:58:44,730 INFO [main] com.metaphacts.di.PlatformPluginExtension - before bean discovery
+2026-01-12 18:58:44,770 INFO [main] com.metaphacts.plugin.AppPluginManager - Loaded plugins: {}
+2026-01-12 18:58:45,550 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Adding internal storage 'metaphactory':
+2026-01-12 18:58:45,550 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Creating readonly storage 'metaphactory' with config type com.metaphacts.services.storage.file.ClassPathStorage$Config
+2026-01-12 18:58:45,555 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Runtime storage is not defined, creating one as mutable file storage at: /runtime-data
+2026-01-12 18:58:45,577 INFO [main] com.metaphacts.security.ShiroServletConfig - Adding authentication filters to filter chain: [authcBasic, authc]
+2026-01-12 18:58:45,585 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Installing plugin extensions...
+2026-01-12 18:58:45,585 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Initializing plugins...
+2026-01-12 18:58:45,585 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Starting plugins...
+2026-01-12 18:58:45,585 INFO [main] com.metaphacts.plugin.AppPluginManager - Initializing plugins...
+2026-01-12 18:58:45,586 INFO [main] com.metaphacts.plugin.AppPluginManager - Starting plugins...
+2026-01-12 18:58:45,586 INFO [main] com.metaphacts.plugin.AppPluginManager - Started plugins: []
+2026-01-12 18:58:45,586 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Started plugins: []
+2026-01-12 18:58:45,586 INFO [main] com.metaphacts.di.MainServletConfig - Main platform servlet context initialized.
+2026-01-12 18:58:48,612 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "namedGraphs"
+2026-01-12 18:58:48,622 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "namedGraphs" successfully initialized
+2026-01-12 18:58:48,622 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "lookup"
+2026-01-12 18:58:48,626 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "lookup" successfully initialized
+2026-01-12 18:58:48,626 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "pathfinder"
+2026-01-12 18:58:48,629 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "pathfinder" successfully initialized
+2026-01-12 18:58:48,629 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "default"
+2026-01-12 18:58:48,636 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "default" successfully initialized
+2026-01-12 18:58:48,637 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "assets"
+2026-01-12 18:58:48,675 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "assets" successfully initialized
+2026-01-12 18:58:48,676 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "tests"
+2026-01-12 18:58:48,679 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "tests" successfully initialized
+2026-01-12 18:58:48,679 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "entityLookup"
+2026-01-12 18:58:48,681 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "entityLookup" successfully initialized
+2026-01-12 18:58:48,681 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "keywordSearch"
+2026-01-12 18:58:48,683 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "keywordSearch" successfully initialized
+2026-01-12 18:58:48,683 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "platformMetadata"
+2026-01-12 18:58:48,718 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "platformMetadata" successfully initialized
+2026-01-12 18:58:48,718 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "label"
+2026-01-12 18:58:48,720 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "label" successfully initialized
+2026-01-12 18:58:48,720 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "defaultEphedra"
+2026-01-12 18:58:48,723 WARN [main] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2026-01-12 18:58:48,738 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "defaultEphedra" successfully initialized
+2026-01-12 18:58:48,738 INFO [main] com.metaphacts.repository.RepositoryManager - Linked default repository for all default DB operations is 'defaultEphedra'
+2026-01-12 18:58:48,738 INFO [main] com.metaphacts.repository.RepositoryManager - Skipping sending test queries to repositories: disabled
+2026-01-12 18:58:48,792 INFO [main] com.metaphacts.di.MainServletConfig - Indexing template pages
+2026-01-12 18:58:48,799 INFO [main] com.metaphacts.templates.index.TemplateIndexManager - Re-indexing platform template index.
+2026-01-12 18:58:48,995 INFO [main] com.metaphacts.config.NamespaceRegistry - Initalizing NamespaceRegistry.
+2026-01-12 18:58:48,995 INFO [main] com.metaphacts.config.NamespaceRegistry - Found namespaces in app "metaphactory"
+2026-01-12 18:58:51,816 INFO [main] com.metaphacts.templates.index.TemplateIndexManager - Update of platform template index completed. Duration: 3 seconds.
+2026-01-12 18:58:51,904 INFO [main] com.metaphacts.search.impl.DefaultSearchServiceManager - Creating SearchService of type metaphacts:graphdbSearch for repository default
+2026-01-12 18:58:51,919 INFO [main] com.metaphacts.search.impl.DefaultSearchServiceManager - Creating SearchService of type metaphacts:templateLookup for repository platformMetadata
+2026-01-12 18:58:51,978 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Loading LDP assets...
+2026-01-12 18:58:51,978 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Loading 3 LDP assets into the "assets" repository
+2026-01-12 18:58:51,992 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Read 3 assets. Loading into the repository...
+2026-01-12 18:58:52,011 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Selected to load: 0
+2026-01-12 18:58:52,014 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Loading finished.
+2026-01-12 18:58:52,015 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - All LDP assets loading finished
+2026-01-12 18:58:52,021 INFO [main] com.metaphacts.pathfinder.impl.DefaultPathFinderServiceManager - Creating PathFinderService of type metaphacts:graphDBPathFinder for repository default
+2026-01-12 18:58:52,049 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager - Asset service has not been configured for assetStorage: no backing storage found.
+2026-01-12 18:58:52,050 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager - Asset service has not been configured: no backing storage for any of assetStorage
+2026-01-12 18:58:52,050 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager -  Asset service related functionality will not be available.
+2026-01-12 18:58:52,107 INFO [weld-worker-1] com.metaphacts.event.LoggingEventListener - Received async system event SystemStartupEvent, created at 2026-01-12T18:58:52.099858215Z
+2026-01-12 18:58:52,260 INFO [main] com.metaphacts.servlet.filter.MDCFilter - Init MDC Filter.
+2026-01-12 18:58:52,261 INFO [main] com.metaphacts.servlet.filter.HttpSecurityHeadersFilter - Initializing HTTP security headers filter.
+2026-01-12 18:58:52,632 INFO [main] com.metaphacts.rest.ContainerApplication - ContainerApplication: registering Swagger API as Container
+2026-01-12 18:58:52,774 INFO [main] com.metaphacts.rest.FormPersistenceApplication - FormPersistenceApplication: registering Swagger API as Form Persistence
+2026-01-12 18:58:52,931 INFO [main] com.metaphacts.rest.RestApplication - RestApplication: registering Swagger API as API
+2026-01-12 18:58:53,071 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Detected the following REST Extensions: []
+2026-01-12 18:58:53,071 INFO [main] com.metaphacts.rest.RestApplicationExtension - Trying to register the following RestExtensions: []
+2026-01-12 23:10:43,246 INFO [Thread-16] com.metaphacts.services.DefaultServiceManager - Trying to shutdown service manager.
+2026-01-12 23:10:43,246 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository manager.
+2026-01-12 23:10:43,257 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "namedGraphs".
+2026-01-12 23:10:43,258 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "lookup".
+2026-01-12 23:10:43,258 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "pathfinder".
+2026-01-12 23:10:43,258 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "keywordSearch".
+2026-01-12 23:10:43,258 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "label".
+2026-01-12 23:10:43,258 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "proxyToDefault".
+2026-01-12 23:10:43,268 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "tests".
+2026-01-12 23:10:43,274 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "entityLookup".
+2026-01-12 23:10:43,274 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "platformMetadata".
+2026-01-12 23:10:43,286 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "defaultEphedra".
+2026-01-12 23:10:43,288 WARN [Thread-12] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2026-01-12 23:10:43,367 INFO [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Shutting down repositories.
+2026-01-12 23:10:43,367 WARN [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2026-01-12 23:10:43,367 WARN [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Failed to unregister RepositoryManager shutdown hook: Shutdown in progress
+2026-01-12 23:10:43,368 INFO [JettyShutdownThread] com.metaphacts.services.DefaultServiceManager - Shutting down services.
+2026-01-12 23:10:43,368 WARN [JettyShutdownThread] com.metaphacts.services.DefaultServiceManager - Failed to unregister ServiceManager shutdown hook: Shutdown in progress
+2026-01-12 23:10:43,368 INFO [JettyShutdownThread] com.metaphacts.services.storage.MainPlatformStorage - Shutting main platform storage and managed child storages
+2026-01-12 23:10:43,379 INFO [JettyShutdownThread] com.metaphacts.di.MainServletConfig - Main platform servlet context in process of shutting down.
+2026-01-13 21:50:26,891 INFO [main] com.metaphacts.di.PlatformPluginExtension - before bean discovery
+2026-01-13 21:50:26,940 INFO [main] com.metaphacts.plugin.AppPluginManager - Loaded plugins: {}
+2026-01-13 21:50:27,701 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Adding internal storage 'metaphactory':
+2026-01-13 21:50:27,702 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Creating readonly storage 'metaphactory' with config type com.metaphacts.services.storage.file.ClassPathStorage$Config
+2026-01-13 21:50:27,708 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Runtime storage is not defined, creating one as mutable file storage at: /runtime-data
+2026-01-13 21:50:27,730 INFO [main] com.metaphacts.security.ShiroServletConfig - Adding authentication filters to filter chain: [authcBasic, authc]
+2026-01-13 21:50:27,738 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Installing plugin extensions...
+2026-01-13 21:50:27,738 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Initializing plugins...
+2026-01-13 21:50:27,738 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Starting plugins...
+2026-01-13 21:50:27,739 INFO [main] com.metaphacts.plugin.AppPluginManager - Initializing plugins...
+2026-01-13 21:50:27,739 INFO [main] com.metaphacts.plugin.AppPluginManager - Starting plugins...
+2026-01-13 21:50:27,739 INFO [main] com.metaphacts.plugin.AppPluginManager - Started plugins: []
+2026-01-13 21:50:27,739 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Started plugins: []
+2026-01-13 21:50:27,739 INFO [main] com.metaphacts.di.MainServletConfig - Main platform servlet context initialized.
+2026-01-13 21:50:30,894 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "namedGraphs"
+2026-01-13 21:50:30,907 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "namedGraphs" successfully initialized
+2026-01-13 21:50:30,907 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "lookup"
+2026-01-13 21:50:30,912 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "lookup" successfully initialized
+2026-01-13 21:50:30,913 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "pathfinder"
+2026-01-13 21:50:30,915 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "pathfinder" successfully initialized
+2026-01-13 21:50:30,915 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "default"
+2026-01-13 21:50:30,923 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "default" successfully initialized
+2026-01-13 21:50:30,924 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "assets"
+2026-01-13 21:50:30,962 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "assets" successfully initialized
+2026-01-13 21:50:30,962 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "tests"
+2026-01-13 21:50:30,966 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "tests" successfully initialized
+2026-01-13 21:50:30,966 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "entityLookup"
+2026-01-13 21:50:30,969 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "entityLookup" successfully initialized
+2026-01-13 21:50:30,969 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "keywordSearch"
+2026-01-13 21:50:30,970 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "keywordSearch" successfully initialized
+2026-01-13 21:50:30,970 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "platformMetadata"
+2026-01-13 21:50:31,004 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "platformMetadata" successfully initialized
+2026-01-13 21:50:31,005 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "label"
+2026-01-13 21:50:31,007 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "label" successfully initialized
+2026-01-13 21:50:31,007 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "defaultEphedra"
+2026-01-13 21:50:31,012 WARN [main] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2026-01-13 21:50:31,028 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "defaultEphedra" successfully initialized
+2026-01-13 21:50:31,029 INFO [main] com.metaphacts.repository.RepositoryManager - Linked default repository for all default DB operations is 'defaultEphedra'
+2026-01-13 21:50:31,029 INFO [main] com.metaphacts.repository.RepositoryManager - Skipping sending test queries to repositories: disabled
+2026-01-13 21:50:31,084 INFO [main] com.metaphacts.di.MainServletConfig - Indexing template pages
+2026-01-13 21:50:31,091 INFO [main] com.metaphacts.templates.index.TemplateIndexManager - Re-indexing platform template index.
+2026-01-13 21:50:31,340 INFO [main] com.metaphacts.config.NamespaceRegistry - Initalizing NamespaceRegistry.
+2026-01-13 21:50:31,341 INFO [main] com.metaphacts.config.NamespaceRegistry - Found namespaces in app "metaphactory"
+2026-01-13 21:50:34,637 INFO [main] com.metaphacts.templates.index.TemplateIndexManager - Update of platform template index completed. Duration: 3 seconds.
+2026-01-13 21:50:34,720 INFO [main] com.metaphacts.search.impl.DefaultSearchServiceManager - Creating SearchService of type metaphacts:graphdbSearch for repository default
+2026-01-13 21:50:34,739 INFO [main] com.metaphacts.search.impl.DefaultSearchServiceManager - Creating SearchService of type metaphacts:templateLookup for repository platformMetadata
+2026-01-13 21:50:34,789 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Loading LDP assets...
+2026-01-13 21:50:34,790 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Loading 3 LDP assets into the "assets" repository
+2026-01-13 21:50:34,803 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Read 3 assets. Loading into the repository...
+2026-01-13 21:50:34,819 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Selected to load: 0
+2026-01-13 21:50:34,825 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Loading finished.
+2026-01-13 21:50:34,825 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - All LDP assets loading finished
+2026-01-13 21:50:34,835 INFO [main] com.metaphacts.pathfinder.impl.DefaultPathFinderServiceManager - Creating PathFinderService of type metaphacts:graphDBPathFinder for repository default
+2026-01-13 21:50:34,872 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager - Asset service has not been configured for assetStorage: no backing storage found.
+2026-01-13 21:50:34,872 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager - Asset service has not been configured: no backing storage for any of assetStorage
+2026-01-13 21:50:34,873 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager -  Asset service related functionality will not be available.
+2026-01-13 21:50:34,921 INFO [weld-worker-6] com.metaphacts.event.LoggingEventListener - Received async system event SystemStartupEvent, created at 2026-01-13T21:50:34.907308090Z
+2026-01-13 21:50:35,113 INFO [main] com.metaphacts.servlet.filter.MDCFilter - Init MDC Filter.
+2026-01-13 21:50:35,114 INFO [main] com.metaphacts.servlet.filter.HttpSecurityHeadersFilter - Initializing HTTP security headers filter.
+2026-01-13 21:50:35,535 INFO [main] com.metaphacts.rest.ContainerApplication - ContainerApplication: registering Swagger API as Container
+2026-01-13 21:50:35,694 INFO [main] com.metaphacts.rest.FormPersistenceApplication - FormPersistenceApplication: registering Swagger API as Form Persistence
+2026-01-13 21:50:35,870 INFO [main] com.metaphacts.rest.RestApplication - RestApplication: registering Swagger API as API
+2026-01-13 21:50:36,080 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Detected the following REST Extensions: []
+2026-01-13 21:50:36,080 INFO [main] com.metaphacts.rest.RestApplicationExtension - Trying to register the following RestExtensions: []
+2026-01-13 21:53:48,316 INFO [qtp1699679644-22] com.metaphacts.services.DefaultServiceManager - Trying to initialize service with id "vocabularymappingsuggestions-simple"
+2026-01-13 21:53:48,320 INFO [qtp1699679644-22] com.metaphacts.services.DefaultServiceManager - Service with id "vocabularymappingsuggestions-simple" successfully initialized
+2026-01-13 21:53:48,376 INFO [qtp1699679644-22] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "defaultEphedra"
+2026-01-13 21:53:48,376 INFO [qtp1699679644-22] com.metaphacts.repository.RepositoryManager - Repository with id "defaultEphedra" successfully initialized
+2026-01-13 22:21:04,476 INFO [Thread-16] com.metaphacts.services.DefaultServiceManager - Trying to shutdown service manager.
+2026-01-13 22:21:04,478 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository manager.
+2026-01-13 22:21:04,478 INFO [Thread-16] com.metaphacts.services.DefaultServiceManager - Trying to shutdown service "vocabularymappingsuggestions-simple".
+2026-01-13 22:21:04,478 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "namedGraphs".
+2026-01-13 22:21:04,479 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "lookup".
+2026-01-13 22:21:04,479 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "pathfinder".
+2026-01-13 22:21:04,480 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "keywordSearch".
+2026-01-13 22:21:04,480 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "label".
+2026-01-13 22:21:04,480 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "proxyToDefault".
+2026-01-13 22:21:04,481 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "tests".
+2026-01-13 22:21:04,483 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "entityLookup".
+2026-01-13 22:21:04,483 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "platformMetadata".
+2026-01-13 22:21:04,499 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "defaultEphedra".
+2026-01-13 22:21:04,502 WARN [Thread-12] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2026-01-13 22:21:04,544 INFO [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Shutting down repositories.
+2026-01-13 22:21:04,545 WARN [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2026-01-13 22:21:04,545 WARN [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Failed to unregister RepositoryManager shutdown hook: Shutdown in progress
+2026-01-13 22:21:04,545 INFO [JettyShutdownThread] com.metaphacts.services.DefaultServiceManager - Shutting down services.
+2026-01-13 22:21:04,545 WARN [JettyShutdownThread] com.metaphacts.services.DefaultServiceManager - Failed to unregister ServiceManager shutdown hook: Shutdown in progress
+2026-01-13 22:21:04,546 INFO [JettyShutdownThread] com.metaphacts.services.storage.MainPlatformStorage - Shutting main platform storage and managed child storages
+2026-01-13 22:21:04,596 INFO [JettyShutdownThread] com.metaphacts.di.MainServletConfig - Main platform servlet context in process of shutting down.
+2026-01-14 18:32:28,556 INFO [main] com.metaphacts.di.PlatformPluginExtension - before bean discovery
+2026-01-14 18:32:28,607 INFO [main] com.metaphacts.plugin.AppPluginManager - Loaded plugins: {}
+2026-01-14 18:32:29,420 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Adding internal storage 'metaphactory':
+2026-01-14 18:32:29,421 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Creating readonly storage 'metaphactory' with config type com.metaphacts.services.storage.file.ClassPathStorage$Config
+2026-01-14 18:32:29,426 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Runtime storage is not defined, creating one as mutable file storage at: /runtime-data
+2026-01-14 18:32:29,448 INFO [main] com.metaphacts.security.ShiroServletConfig - Adding authentication filters to filter chain: [authcBasic, authc]
+2026-01-14 18:32:29,456 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Installing plugin extensions...
+2026-01-14 18:32:29,456 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Initializing plugins...
+2026-01-14 18:32:29,457 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Starting plugins...
+2026-01-14 18:32:29,457 INFO [main] com.metaphacts.plugin.AppPluginManager - Initializing plugins...
+2026-01-14 18:32:29,457 INFO [main] com.metaphacts.plugin.AppPluginManager - Starting plugins...
+2026-01-14 18:32:29,457 INFO [main] com.metaphacts.plugin.AppPluginManager - Started plugins: []
+2026-01-14 18:32:29,457 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Started plugins: []
+2026-01-14 18:32:29,457 INFO [main] com.metaphacts.di.MainServletConfig - Main platform servlet context initialized.
+2026-01-14 18:32:32,778 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "namedGraphs"
+2026-01-14 18:32:32,789 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "namedGraphs" successfully initialized
+2026-01-14 18:32:32,789 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "lookup"
+2026-01-14 18:32:32,793 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "lookup" successfully initialized
+2026-01-14 18:32:32,793 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "pathfinder"
+2026-01-14 18:32:32,796 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "pathfinder" successfully initialized
+2026-01-14 18:32:32,796 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "default"
+2026-01-14 18:32:32,803 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "default" successfully initialized
+2026-01-14 18:32:32,804 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "assets"
+2026-01-14 18:32:32,843 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "assets" successfully initialized
+2026-01-14 18:32:32,843 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "tests"
+2026-01-14 18:32:32,847 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "tests" successfully initialized
+2026-01-14 18:32:32,848 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "entityLookup"
+2026-01-14 18:32:32,850 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "entityLookup" successfully initialized
+2026-01-14 18:32:32,850 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "keywordSearch"
+2026-01-14 18:32:32,852 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "keywordSearch" successfully initialized
+2026-01-14 18:32:32,852 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "platformMetadata"
+2026-01-14 18:32:32,886 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "platformMetadata" successfully initialized
+2026-01-14 18:32:32,886 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "label"
+2026-01-14 18:32:32,887 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "label" successfully initialized
+2026-01-14 18:32:32,888 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "defaultEphedra"
+2026-01-14 18:32:32,892 WARN [main] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2026-01-14 18:32:32,907 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "defaultEphedra" successfully initialized
+2026-01-14 18:32:32,908 INFO [main] com.metaphacts.repository.RepositoryManager - Linked default repository for all default DB operations is 'defaultEphedra'
+2026-01-14 18:32:32,908 INFO [main] com.metaphacts.repository.RepositoryManager - Skipping sending test queries to repositories: disabled
+2026-01-14 18:32:32,964 INFO [main] com.metaphacts.services.DefaultServiceManager - Trying to initialize service with id "vocabularymappingsuggestions-simple"
+2026-01-14 18:32:32,966 INFO [main] com.metaphacts.services.DefaultServiceManager - Service with id "vocabularymappingsuggestions-simple" successfully initialized
+2026-01-14 18:32:32,968 INFO [main] com.metaphacts.di.MainServletConfig - Indexing template pages
+2026-01-14 18:32:32,975 INFO [main] com.metaphacts.templates.index.TemplateIndexManager - Re-indexing platform template index.
+2026-01-14 18:32:33,180 INFO [main] com.metaphacts.config.NamespaceRegistry - Initalizing NamespaceRegistry.
+2026-01-14 18:32:33,181 INFO [main] com.metaphacts.config.NamespaceRegistry - Found namespaces in app "metaphactory"
+2026-01-14 18:32:36,407 INFO [main] com.metaphacts.templates.index.TemplateIndexManager - Update of platform template index completed. Duration: 3 seconds.
+2026-01-14 18:32:36,475 INFO [main] com.metaphacts.search.impl.DefaultSearchServiceManager - Creating SearchService of type metaphacts:graphdbSearch for repository default
+2026-01-14 18:32:36,487 INFO [main] com.metaphacts.search.impl.DefaultSearchServiceManager - Creating SearchService of type metaphacts:templateLookup for repository platformMetadata
+2026-01-14 18:32:36,539 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Loading LDP assets...
+2026-01-14 18:32:36,539 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Loading 3 LDP assets into the "assets" repository
+2026-01-14 18:32:36,550 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Read 3 assets. Loading into the repository...
+2026-01-14 18:32:36,568 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Selected to load: 0
+2026-01-14 18:32:36,572 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Loading finished.
+2026-01-14 18:32:36,572 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - All LDP assets loading finished
+2026-01-14 18:32:36,579 INFO [main] com.metaphacts.pathfinder.impl.DefaultPathFinderServiceManager - Creating PathFinderService of type metaphacts:graphDBPathFinder for repository default
+2026-01-14 18:32:36,595 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager - Asset service has not been configured for assetStorage: no backing storage found.
+2026-01-14 18:32:36,596 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager - Asset service has not been configured: no backing storage for any of assetStorage
+2026-01-14 18:32:36,597 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager -  Asset service related functionality will not be available.
+2026-01-14 18:32:36,674 INFO [weld-worker-5] com.metaphacts.event.LoggingEventListener - Received async system event SystemStartupEvent, created at 2026-01-14T18:32:36.667959132Z
+2026-01-14 18:32:36,967 INFO [main] com.metaphacts.servlet.filter.MDCFilter - Init MDC Filter.
+2026-01-14 18:32:36,972 INFO [main] com.metaphacts.servlet.filter.HttpSecurityHeadersFilter - Initializing HTTP security headers filter.
+2026-01-14 18:32:37,489 INFO [main] com.metaphacts.rest.ContainerApplication - ContainerApplication: registering Swagger API as Container
+2026-01-14 18:32:37,690 INFO [main] com.metaphacts.rest.FormPersistenceApplication - FormPersistenceApplication: registering Swagger API as Form Persistence
+2026-01-14 18:32:37,888 INFO [main] com.metaphacts.rest.RestApplication - RestApplication: registering Swagger API as API
+2026-01-14 18:32:38,079 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Detected the following REST Extensions: []
+2026-01-14 18:32:38,079 INFO [main] com.metaphacts.rest.RestApplicationExtension - Trying to register the following RestExtensions: []
+2026-01-14 23:05:45,379 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository manager.
+2026-01-14 23:05:45,377 INFO [Thread-16] com.metaphacts.services.DefaultServiceManager - Trying to shutdown service manager.
+2026-01-14 23:05:45,381 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "namedGraphs".
+2026-01-14 23:05:45,382 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "lookup".
+2026-01-14 23:05:45,382 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "pathfinder".
+2026-01-14 23:05:45,382 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "keywordSearch".
+2026-01-14 23:05:45,382 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "label".
+2026-01-14 23:05:45,382 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "proxyToDefault".
+2026-01-14 23:05:45,383 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "tests".
+2026-01-14 23:05:45,387 INFO [Thread-16] com.metaphacts.services.DefaultServiceManager - Trying to shutdown service "vocabularymappingsuggestions-simple".
+2026-01-14 23:05:45,389 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "entityLookup".
+2026-01-14 23:05:45,389 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "platformMetadata".
+2026-01-14 23:05:45,402 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "defaultEphedra".
+2026-01-14 23:05:45,406 WARN [Thread-12] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2026-01-14 23:05:45,459 INFO [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Shutting down repositories.
+2026-01-14 23:05:45,459 WARN [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2026-01-14 23:05:45,459 WARN [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Failed to unregister RepositoryManager shutdown hook: Shutdown in progress
+2026-01-14 23:05:45,459 INFO [JettyShutdownThread] com.metaphacts.services.DefaultServiceManager - Shutting down services.
+2026-01-14 23:05:45,460 WARN [JettyShutdownThread] com.metaphacts.services.DefaultServiceManager - Failed to unregister ServiceManager shutdown hook: Shutdown in progress
+2026-01-14 23:05:45,460 INFO [JettyShutdownThread] com.metaphacts.services.storage.MainPlatformStorage - Shutting main platform storage and managed child storages
+2026-01-14 23:05:45,471 INFO [JettyShutdownThread] com.metaphacts.di.MainServletConfig - Main platform servlet context in process of shutting down.
+2026-01-15 14:49:47,447 INFO [main] com.metaphacts.di.PlatformPluginExtension - before bean discovery
+2026-01-15 14:49:47,492 INFO [main] com.metaphacts.plugin.AppPluginManager - Loaded plugins: {}
+2026-01-15 14:49:48,263 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Adding internal storage 'metaphactory':
+2026-01-15 14:49:48,263 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Creating readonly storage 'metaphactory' with config type com.metaphacts.services.storage.file.ClassPathStorage$Config
+2026-01-15 14:49:48,269 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Runtime storage is not defined, creating one as mutable file storage at: /runtime-data
+2026-01-15 14:49:48,291 INFO [main] com.metaphacts.security.ShiroServletConfig - Adding authentication filters to filter chain: [authcBasic, authc]
+2026-01-15 14:49:48,298 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Installing plugin extensions...
+2026-01-15 14:49:48,299 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Initializing plugins...
+2026-01-15 14:49:48,299 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Starting plugins...
+2026-01-15 14:49:48,299 INFO [main] com.metaphacts.plugin.AppPluginManager - Initializing plugins...
+2026-01-15 14:49:48,299 INFO [main] com.metaphacts.plugin.AppPluginManager - Starting plugins...
+2026-01-15 14:49:48,299 INFO [main] com.metaphacts.plugin.AppPluginManager - Started plugins: []
+2026-01-15 14:49:48,299 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Started plugins: []
+2026-01-15 14:49:48,299 INFO [main] com.metaphacts.di.MainServletConfig - Main platform servlet context initialized.
+2026-01-15 14:49:51,329 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "namedGraphs"
+2026-01-15 14:49:51,340 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "namedGraphs" successfully initialized
+2026-01-15 14:49:51,340 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "lookup"
+2026-01-15 14:49:51,345 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "lookup" successfully initialized
+2026-01-15 14:49:51,345 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "pathfinder"
+2026-01-15 14:49:51,347 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "pathfinder" successfully initialized
+2026-01-15 14:49:51,348 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "default"
+2026-01-15 14:49:51,355 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "default" successfully initialized
+2026-01-15 14:49:51,356 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "assets"
+2026-01-15 14:49:51,392 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "assets" successfully initialized
+2026-01-15 14:49:51,393 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "tests"
+2026-01-15 14:49:51,396 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "tests" successfully initialized
+2026-01-15 14:49:51,396 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "entityLookup"
+2026-01-15 14:49:51,398 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "entityLookup" successfully initialized
+2026-01-15 14:49:51,399 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "keywordSearch"
+2026-01-15 14:49:51,400 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "keywordSearch" successfully initialized
+2026-01-15 14:49:51,400 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "platformMetadata"
+2026-01-15 14:49:51,435 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "platformMetadata" successfully initialized
+2026-01-15 14:49:51,435 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "label"
+2026-01-15 14:49:51,437 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "label" successfully initialized
+2026-01-15 14:49:51,437 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "defaultEphedra"
+2026-01-15 14:49:51,441 WARN [main] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2026-01-15 14:49:51,458 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "defaultEphedra" successfully initialized
+2026-01-15 14:49:51,458 INFO [main] com.metaphacts.repository.RepositoryManager - Linked default repository for all default DB operations is 'defaultEphedra'
+2026-01-15 14:49:51,458 INFO [main] com.metaphacts.repository.RepositoryManager - Skipping sending test queries to repositories: disabled
+2026-01-15 14:49:51,514 INFO [main] com.metaphacts.services.DefaultServiceManager - Trying to initialize service with id "vocabularymappingsuggestions-simple"
+2026-01-15 14:49:51,515 INFO [main] com.metaphacts.services.DefaultServiceManager - Service with id "vocabularymappingsuggestions-simple" successfully initialized
+2026-01-15 14:49:51,517 INFO [main] com.metaphacts.di.MainServletConfig - Indexing template pages
+2026-01-15 14:49:51,524 INFO [main] com.metaphacts.templates.index.TemplateIndexManager - Re-indexing platform template index.
+2026-01-15 14:49:51,718 INFO [main] com.metaphacts.config.NamespaceRegistry - Initalizing NamespaceRegistry.
+2026-01-15 14:49:51,719 INFO [main] com.metaphacts.config.NamespaceRegistry - Found namespaces in app "metaphactory"
+2026-01-15 14:49:54,952 INFO [main] com.metaphacts.templates.index.TemplateIndexManager - Update of platform template index completed. Duration: 3 seconds.
+2026-01-15 14:49:55,066 INFO [main] com.metaphacts.search.impl.DefaultSearchServiceManager - Creating SearchService of type metaphacts:graphdbSearch for repository default
+2026-01-15 14:49:55,089 INFO [main] com.metaphacts.search.impl.DefaultSearchServiceManager - Creating SearchService of type metaphacts:templateLookup for repository platformMetadata
+2026-01-15 14:49:55,153 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Loading LDP assets...
+2026-01-15 14:49:55,154 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Loading 3 LDP assets into the "assets" repository
+2026-01-15 14:49:55,167 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Read 3 assets. Loading into the repository...
+2026-01-15 14:49:55,187 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Selected to load: 0
+2026-01-15 14:49:55,191 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Loading finished.
+2026-01-15 14:49:55,191 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - All LDP assets loading finished
+2026-01-15 14:49:55,210 INFO [main] com.metaphacts.pathfinder.impl.DefaultPathFinderServiceManager - Creating PathFinderService of type metaphacts:graphDBPathFinder for repository default
+2026-01-15 14:49:55,228 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager - Asset service has not been configured for assetStorage: no backing storage found.
+2026-01-15 14:49:55,229 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager - Asset service has not been configured: no backing storage for any of assetStorage
+2026-01-15 14:49:55,229 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager -  Asset service related functionality will not be available.
+2026-01-15 14:49:55,344 INFO [weld-worker-4] com.metaphacts.event.LoggingEventListener - Received async system event SystemStartupEvent, created at 2026-01-15T14:49:55.336173507Z
+2026-01-15 14:49:55,526 INFO [main] com.metaphacts.servlet.filter.MDCFilter - Init MDC Filter.
+2026-01-15 14:49:55,527 INFO [main] com.metaphacts.servlet.filter.HttpSecurityHeadersFilter - Initializing HTTP security headers filter.
+2026-01-15 14:49:55,910 INFO [main] com.metaphacts.rest.ContainerApplication - ContainerApplication: registering Swagger API as Container
+2026-01-15 14:49:56,106 INFO [main] com.metaphacts.rest.FormPersistenceApplication - FormPersistenceApplication: registering Swagger API as Form Persistence
+2026-01-15 14:49:56,302 INFO [main] com.metaphacts.rest.RestApplication - RestApplication: registering Swagger API as API
+2026-01-15 14:49:56,488 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Detected the following REST Extensions: []
+2026-01-15 14:49:56,489 INFO [main] com.metaphacts.rest.RestApplicationExtension - Trying to register the following RestExtensions: []
+2026-01-15 16:50:04,285 INFO [Union Scheduler-132] com.metaphacts.repository.graphdb.GraphDBConnectorManager - No GraphDB connectors found in repository 'default' that can be used for optimized full text search. Falling back to SPARQL 1.1 regex based search. Refer to the GraphDB documentation for setting up a Connector that can be used for fulltext search.
+2026-01-15 19:36:33,174 WARN [qtp1699679644-643] com.metaphacts.cache.ResourceDescriptionCacheHolder$1 - Execution error while populating cache repository.LabelCache: java.lang.RuntimeException: Failed to query for literal of IRI(s).
+2026-01-15 19:36:33,182 WARN [qtp1699679644-643] com.metaphacts.rest.DefaultExceptionMapper - Unhandled error during web request: Failed to query for literal of IRI(s).
+2026-01-15 19:37:43,933 WARN [qtp1699679644-852] com.metaphacts.cache.ResourceDescriptionCacheHolder$1 - Execution error while populating cache repository.LabelCache: java.lang.RuntimeException: Failed to query for literal of IRI(s).
+2026-01-15 19:37:43,934 WARN [qtp1699679644-852] com.metaphacts.rest.DefaultExceptionMapper - Unhandled error during web request: Failed to query for literal of IRI(s).
+2026-01-15 20:07:38,391 WARN [qtp1699679644-859] com.metaphacts.cache.ResourceDescriptionCacheHolder$1 - Execution error while populating cache repository.LabelCache: java.lang.RuntimeException: Failed to query for literal of IRI(s).
+2026-01-15 20:07:38,393 WARN [qtp1699679644-859] com.metaphacts.rest.DefaultExceptionMapper - Unhandled error during web request: Failed to query for literal of IRI(s).
+2026-01-15 20:09:45,931 WARN [qtp1699679644-939] com.metaphacts.rest.DefaultExceptionMapper - Unhandled error during web request: Not a valid (absolute) IRI: {{subject.value}}\
+2026-01-15 20:09:55,546 WARN [qtp1699679644-971] com.metaphacts.cache.ResourceDescriptionCacheHolder$1 - Execution error while populating cache repository.LabelCache: java.lang.RuntimeException: Failed to query for literal of IRI(s).
+2026-01-15 20:09:55,546 WARN [qtp1699679644-971] com.metaphacts.rest.DefaultExceptionMapper - Unhandled error during web request: Failed to query for literal of IRI(s).
+2026-01-15 22:36:18,882 INFO [Thread-16] com.metaphacts.services.DefaultServiceManager - Trying to shutdown service manager.
+2026-01-15 22:36:18,883 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository manager.
+2026-01-15 22:36:18,890 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "namedGraphs".
+2026-01-15 22:36:18,891 INFO [Thread-16] com.metaphacts.services.DefaultServiceManager - Trying to shutdown service "vocabularymappingsuggestions-simple".
+2026-01-15 22:36:18,891 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "lookup".
+2026-01-15 22:36:18,892 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "pathfinder".
+2026-01-15 22:36:18,892 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "keywordSearch".
+2026-01-15 22:36:18,892 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "label".
+2026-01-15 22:36:18,892 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "proxyToDefault".
+2026-01-15 22:36:18,893 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "tests".
+2026-01-15 22:36:18,936 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "entityLookup".
+2026-01-15 22:36:18,936 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "platformMetadata".
+2026-01-15 22:36:18,948 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "defaultEphedra".
+2026-01-15 22:36:18,951 WARN [Thread-12] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2026-01-15 22:36:19,016 INFO [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Shutting down repositories.
+2026-01-15 22:36:19,017 WARN [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2026-01-15 22:36:19,017 WARN [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Failed to unregister RepositoryManager shutdown hook: Shutdown in progress
+2026-01-15 22:36:19,017 INFO [JettyShutdownThread] com.metaphacts.services.DefaultServiceManager - Shutting down services.
+2026-01-15 22:36:19,018 WARN [JettyShutdownThread] com.metaphacts.services.DefaultServiceManager - Failed to unregister ServiceManager shutdown hook: Shutdown in progress
+2026-01-15 22:36:19,018 INFO [JettyShutdownThread] com.metaphacts.util.ExecutorManager - Shutting down executor manager
+2026-01-15 22:36:19,019 INFO [JettyShutdownThread] com.metaphacts.services.storage.MainPlatformStorage - Shutting main platform storage and managed child storages
+2026-01-15 22:36:19,030 INFO [JettyShutdownThread] com.metaphacts.di.MainServletConfig - Main platform servlet context in process of shutting down.
+2026-01-16 15:16:12,357 INFO [main] com.metaphacts.di.PlatformPluginExtension - before bean discovery
+2026-01-16 15:16:12,398 INFO [main] com.metaphacts.plugin.AppPluginManager - Loaded plugins: {}
+2026-01-16 15:16:13,199 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Adding internal storage 'metaphactory':
+2026-01-16 15:16:13,199 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Creating readonly storage 'metaphactory' with config type com.metaphacts.services.storage.file.ClassPathStorage$Config
+2026-01-16 15:16:13,205 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Runtime storage is not defined, creating one as mutable file storage at: /runtime-data
+2026-01-16 15:16:13,225 INFO [main] com.metaphacts.security.ShiroServletConfig - Adding authentication filters to filter chain: [authcBasic, authc]
+2026-01-16 15:16:13,232 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Installing plugin extensions...
+2026-01-16 15:16:13,232 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Initializing plugins...
+2026-01-16 15:16:13,232 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Starting plugins...
+2026-01-16 15:16:13,233 INFO [main] com.metaphacts.plugin.AppPluginManager - Initializing plugins...
+2026-01-16 15:16:13,233 INFO [main] com.metaphacts.plugin.AppPluginManager - Starting plugins...
+2026-01-16 15:16:13,233 INFO [main] com.metaphacts.plugin.AppPluginManager - Started plugins: []
+2026-01-16 15:16:13,233 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Started plugins: []
+2026-01-16 15:16:13,233 INFO [main] com.metaphacts.di.MainServletConfig - Main platform servlet context initialized.
+2026-01-16 15:16:16,134 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "namedGraphs"
+2026-01-16 15:16:16,145 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "namedGraphs" successfully initialized
+2026-01-16 15:16:16,145 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "lookup"
+2026-01-16 15:16:16,149 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "lookup" successfully initialized
+2026-01-16 15:16:16,149 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "pathfinder"
+2026-01-16 15:16:16,152 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "pathfinder" successfully initialized
+2026-01-16 15:16:16,152 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "default"
+2026-01-16 15:16:16,159 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "default" successfully initialized
+2026-01-16 15:16:16,160 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "assets"
+2026-01-16 15:16:16,194 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "assets" successfully initialized
+2026-01-16 15:16:16,195 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "tests"
+2026-01-16 15:16:16,198 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "tests" successfully initialized
+2026-01-16 15:16:16,198 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "entityLookup"
+2026-01-16 15:16:16,200 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "entityLookup" successfully initialized
+2026-01-16 15:16:16,200 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "keywordSearch"
+2026-01-16 15:16:16,201 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "keywordSearch" successfully initialized
+2026-01-16 15:16:16,201 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "platformMetadata"
+2026-01-16 15:16:16,233 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "platformMetadata" successfully initialized
+2026-01-16 15:16:16,233 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "label"
+2026-01-16 15:16:16,235 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "label" successfully initialized
+2026-01-16 15:16:16,235 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "defaultEphedra"
+2026-01-16 15:16:16,238 WARN [main] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2026-01-16 15:16:16,253 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "defaultEphedra" successfully initialized
+2026-01-16 15:16:16,253 INFO [main] com.metaphacts.repository.RepositoryManager - Linked default repository for all default DB operations is 'defaultEphedra'
+2026-01-16 15:16:16,253 INFO [main] com.metaphacts.repository.RepositoryManager - Skipping sending test queries to repositories: disabled
+2026-01-16 15:16:16,306 INFO [main] com.metaphacts.services.DefaultServiceManager - Trying to initialize service with id "vocabularymappingsuggestions-simple"
+2026-01-16 15:16:16,308 INFO [main] com.metaphacts.services.DefaultServiceManager - Service with id "vocabularymappingsuggestions-simple" successfully initialized
+2026-01-16 15:16:16,310 INFO [main] com.metaphacts.di.MainServletConfig - Indexing template pages
+2026-01-16 15:16:16,317 INFO [main] com.metaphacts.templates.index.TemplateIndexManager - Re-indexing platform template index.
+2026-01-16 15:16:16,519 INFO [main] com.metaphacts.config.NamespaceRegistry - Initalizing NamespaceRegistry.
+2026-01-16 15:16:16,520 INFO [main] com.metaphacts.config.NamespaceRegistry - Found namespaces in app "metaphactory"
+2026-01-16 15:16:19,431 INFO [main] com.metaphacts.templates.index.TemplateIndexManager - Update of platform template index completed. Duration: 3 seconds.
+2026-01-16 15:16:19,504 INFO [main] com.metaphacts.search.impl.DefaultSearchServiceManager - Creating SearchService of type metaphacts:graphdbSearch for repository default
+2026-01-16 15:16:19,521 INFO [main] com.metaphacts.search.impl.DefaultSearchServiceManager - Creating SearchService of type metaphacts:templateLookup for repository platformMetadata
+2026-01-16 15:16:19,567 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Loading LDP assets...
+2026-01-16 15:16:19,567 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Loading 3 LDP assets into the "assets" repository
+2026-01-16 15:16:19,578 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Read 3 assets. Loading into the repository...
+2026-01-16 15:16:19,598 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Selected to load: 0
+2026-01-16 15:16:19,608 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Loading finished.
+2026-01-16 15:16:19,608 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - All LDP assets loading finished
+2026-01-16 15:16:19,619 INFO [main] com.metaphacts.pathfinder.impl.DefaultPathFinderServiceManager - Creating PathFinderService of type metaphacts:graphDBPathFinder for repository default
+2026-01-16 15:16:19,643 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager - Asset service has not been configured for assetStorage: no backing storage found.
+2026-01-16 15:16:19,643 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager - Asset service has not been configured: no backing storage for any of assetStorage
+2026-01-16 15:16:19,644 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager -  Asset service related functionality will not be available.
+2026-01-16 15:16:19,719 INFO [weld-worker-5] com.metaphacts.event.LoggingEventListener - Received async system event SystemStartupEvent, created at 2026-01-16T15:16:19.712961048Z
+2026-01-16 15:16:19,870 INFO [main] com.metaphacts.servlet.filter.MDCFilter - Init MDC Filter.
+2026-01-16 15:16:19,871 INFO [main] com.metaphacts.servlet.filter.HttpSecurityHeadersFilter - Initializing HTTP security headers filter.
+2026-01-16 15:16:20,266 INFO [main] com.metaphacts.rest.ContainerApplication - ContainerApplication: registering Swagger API as Container
+2026-01-16 15:16:20,424 INFO [main] com.metaphacts.rest.FormPersistenceApplication - FormPersistenceApplication: registering Swagger API as Form Persistence
+2026-01-16 15:16:20,579 INFO [main] com.metaphacts.rest.RestApplication - RestApplication: registering Swagger API as API
+2026-01-16 15:16:20,735 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Detected the following REST Extensions: []
+2026-01-16 15:16:20,735 INFO [main] com.metaphacts.rest.RestApplicationExtension - Trying to register the following RestExtensions: []
+2026-01-16 17:09:41,378 INFO [Union Scheduler-1] com.metaphacts.repository.graphdb.GraphDBConnectorManager - No GraphDB connectors found in repository 'default' that can be used for optimized full text search. Falling back to SPARQL 1.1 regex based search. Refer to the GraphDB documentation for setting up a Connector that can be used for fulltext search.
+2026-01-16 21:12:57,940 INFO [qtp1699679644-456] com.metaphacts.repository.RepositoryManager - Testing connection for repository "default".
+2026-01-16 21:12:57,947 INFO [qtp1699679644-456] com.metaphacts.repository.RepositoryManager - Connection to repository "default" has been established successfully.
+2026-01-16 22:19:45,408 WARN [qtp1699679644-671] com.metaphacts.rest.endpoint.TemplateEndpoint - Concurrent modification of page Template:http://example.org/school/Student
+2026-01-16 22:20:13,161 WARN [qtp1699679644-629] com.metaphacts.rest.endpoint.TemplateEndpoint - Concurrent modification of page Template:http://example.org/school/Student
+2026-01-16 23:04:23,271 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository manager.
+2026-01-16 23:04:23,271 INFO [Thread-16] com.metaphacts.services.DefaultServiceManager - Trying to shutdown service manager.
+2026-01-16 23:04:23,282 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "namedGraphs".
+2026-01-16 23:04:23,282 INFO [Thread-16] com.metaphacts.services.DefaultServiceManager - Trying to shutdown service "vocabularymappingsuggestions-simple".
+2026-01-16 23:04:23,283 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "lookup".
+2026-01-16 23:04:23,283 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "pathfinder".
+2026-01-16 23:04:23,284 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "keywordSearch".
+2026-01-16 23:04:23,284 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "label".
+2026-01-16 23:04:23,285 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "proxyToDefault".
+2026-01-16 23:04:23,288 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "tests".
+2026-01-16 23:04:23,304 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "entityLookup".
+2026-01-16 23:04:23,304 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "platformMetadata".
+2026-01-16 23:04:23,323 INFO [Thread-12] com.metaphacts.repository.RepositoryManager - Trying to shutdown repository "defaultEphedra".
+2026-01-16 23:04:23,325 WARN [Thread-12] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2026-01-16 23:04:23,436 INFO [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Shutting down repositories.
+2026-01-16 23:04:23,436 WARN [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2026-01-16 23:04:23,436 WARN [JettyShutdownThread] com.metaphacts.repository.RepositoryManager - Failed to unregister RepositoryManager shutdown hook: Shutdown in progress
+2026-01-16 23:04:23,437 INFO [JettyShutdownThread] com.metaphacts.services.DefaultServiceManager - Shutting down services.
+2026-01-16 23:04:23,437 WARN [JettyShutdownThread] com.metaphacts.services.DefaultServiceManager - Failed to unregister ServiceManager shutdown hook: Shutdown in progress
+2026-01-16 23:04:23,437 INFO [JettyShutdownThread] com.metaphacts.util.ExecutorManager - Shutting down executor manager
+2026-01-16 23:04:23,439 INFO [JettyShutdownThread] com.metaphacts.services.storage.MainPlatformStorage - Shutting main platform storage and managed child storages
+2026-01-16 23:04:23,457 INFO [JettyShutdownThread] com.metaphacts.di.MainServletConfig - Main platform servlet context in process of shutting down.
+2026-01-20 15:06:55,402 INFO [main] com.metaphacts.di.PlatformPluginExtension - before bean discovery
+2026-01-20 15:06:55,439 INFO [main] com.metaphacts.plugin.AppPluginManager - Loaded plugins: {}
+2026-01-20 15:06:56,197 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Adding internal storage 'metaphactory':
+2026-01-20 15:06:56,197 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Creating readonly storage 'metaphactory' with config type com.metaphacts.services.storage.file.ClassPathStorage$Config
+2026-01-20 15:06:56,204 INFO [main] com.metaphacts.services.storage.MainPlatformStorage - Runtime storage is not defined, creating one as mutable file storage at: /runtime-data
+2026-01-20 15:06:56,227 INFO [main] com.metaphacts.security.ShiroServletConfig - Adding authentication filters to filter chain: [authcBasic, authc]
+2026-01-20 15:06:56,235 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Installing plugin extensions...
+2026-01-20 15:06:56,236 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Initializing plugins...
+2026-01-20 15:06:56,236 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Starting plugins...
+2026-01-20 15:06:56,236 INFO [main] com.metaphacts.plugin.AppPluginManager - Initializing plugins...
+2026-01-20 15:06:56,236 INFO [main] com.metaphacts.plugin.AppPluginManager - Starting plugins...
+2026-01-20 15:06:56,236 INFO [main] com.metaphacts.plugin.AppPluginManager - Started plugins: []
+2026-01-20 15:06:56,236 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Started plugins: []
+2026-01-20 15:06:56,236 INFO [main] com.metaphacts.di.MainServletConfig - Main platform servlet context initialized.
+2026-01-20 15:06:59,376 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "namedGraphs"
+2026-01-20 15:06:59,387 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "namedGraphs" successfully initialized
+2026-01-20 15:06:59,387 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "lookup"
+2026-01-20 15:06:59,392 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "lookup" successfully initialized
+2026-01-20 15:06:59,393 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "pathfinder"
+2026-01-20 15:06:59,396 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "pathfinder" successfully initialized
+2026-01-20 15:06:59,396 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "default"
+2026-01-20 15:06:59,403 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "default" successfully initialized
+2026-01-20 15:06:59,404 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "assets"
+2026-01-20 15:06:59,445 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "assets" successfully initialized
+2026-01-20 15:06:59,446 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "tests"
+2026-01-20 15:06:59,449 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "tests" successfully initialized
+2026-01-20 15:06:59,449 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "entityLookup"
+2026-01-20 15:06:59,451 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "entityLookup" successfully initialized
+2026-01-20 15:06:59,451 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "keywordSearch"
+2026-01-20 15:06:59,453 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "keywordSearch" successfully initialized
+2026-01-20 15:06:59,453 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "platformMetadata"
+2026-01-20 15:06:59,490 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "platformMetadata" successfully initialized
+2026-01-20 15:06:59,490 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "label"
+2026-01-20 15:06:59,492 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "label" successfully initialized
+2026-01-20 15:06:59,492 INFO [main] com.metaphacts.repository.RepositoryManager - Trying to initialize repository with id "defaultEphedra"
+2026-01-20 15:06:59,496 WARN [main] com.metaphacts.repository.RepositoryManager - Linked default repository 'defaultEphedra' does not exist. Check 'linkedDefaultRepository' setting. Falling back to default
+2026-01-20 15:06:59,512 INFO [main] com.metaphacts.repository.RepositoryManager - Repository with id "defaultEphedra" successfully initialized
+2026-01-20 15:06:59,513 INFO [main] com.metaphacts.repository.RepositoryManager - Linked default repository for all default DB operations is 'defaultEphedra'
+2026-01-20 15:06:59,514 INFO [main] com.metaphacts.repository.RepositoryManager - Skipping sending test queries to repositories: disabled
+2026-01-20 15:06:59,616 INFO [main] com.metaphacts.services.DefaultServiceManager - Trying to initialize service with id "vocabularymappingsuggestions-simple"
+2026-01-20 15:06:59,619 INFO [main] com.metaphacts.services.DefaultServiceManager - Service with id "vocabularymappingsuggestions-simple" successfully initialized
+2026-01-20 15:06:59,622 INFO [main] com.metaphacts.di.MainServletConfig - Indexing template pages
+2026-01-20 15:06:59,634 INFO [main] com.metaphacts.templates.index.TemplateIndexManager - Re-indexing platform template index.
+2026-01-20 15:06:59,852 INFO [main] com.metaphacts.config.NamespaceRegistry - Initalizing NamespaceRegistry.
+2026-01-20 15:06:59,853 INFO [main] com.metaphacts.config.NamespaceRegistry - Found namespaces in app "metaphactory"
+2026-01-20 15:07:02,865 INFO [main] com.metaphacts.templates.index.TemplateIndexManager - Update of platform template index completed. Duration: 3 seconds.
+2026-01-20 15:07:02,938 INFO [main] com.metaphacts.search.impl.DefaultSearchServiceManager - Creating SearchService of type metaphacts:graphdbSearch for repository default
+2026-01-20 15:07:02,956 INFO [main] com.metaphacts.search.impl.DefaultSearchServiceManager - Creating SearchService of type metaphacts:templateLookup for repository platformMetadata
+2026-01-20 15:07:02,997 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Loading LDP assets...
+2026-01-20 15:07:02,998 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Loading 3 LDP assets into the "assets" repository
+2026-01-20 15:07:03,009 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Read 3 assets. Loading into the repository...
+2026-01-20 15:07:03,026 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Selected to load: 0
+2026-01-20 15:07:03,029 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - Loading finished.
+2026-01-20 15:07:03,030 INFO [main] com.metaphacts.data.rdf.container.LDPAssetsLoader - All LDP assets loading finished
+2026-01-20 15:07:03,039 INFO [main] com.metaphacts.pathfinder.impl.DefaultPathFinderServiceManager - Creating PathFinderService of type metaphacts:graphDBPathFinder for repository default
+2026-01-20 15:07:03,065 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager - Asset service has not been configured for assetStorage: no backing storage found.
+2026-01-20 15:07:03,065 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager - Asset service has not been configured: no backing storage for any of assetStorage
+2026-01-20 15:07:03,066 INFO [Asset Service Init] com.metaphacts.services.assets.AssetServiceManager -  Asset service related functionality will not be available.
+2026-01-20 15:07:03,117 INFO [weld-worker-2] com.metaphacts.event.LoggingEventListener - Received async system event SystemStartupEvent, created at 2026-01-20T15:07:03.105121382Z
+2026-01-20 15:07:03,291 INFO [main] com.metaphacts.servlet.filter.MDCFilter - Init MDC Filter.
+2026-01-20 15:07:03,292 INFO [main] com.metaphacts.servlet.filter.HttpSecurityHeadersFilter - Initializing HTTP security headers filter.
+2026-01-20 15:07:03,725 INFO [main] com.metaphacts.rest.ContainerApplication - ContainerApplication: registering Swagger API as Container
+2026-01-20 15:07:03,891 INFO [main] com.metaphacts.rest.FormPersistenceApplication - FormPersistenceApplication: registering Swagger API as Form Persistence
+2026-01-20 15:07:04,091 INFO [main] com.metaphacts.rest.RestApplication - RestApplication: registering Swagger API as API
+2026-01-20 15:07:04,278 INFO [main] com.metaphacts.plugin.PlatformPluginManager - Detected the following REST Extensions: []
+2026-01-20 15:07:04,279 INFO [main] com.metaphacts.rest.RestApplicationExtension - Trying to register the following RestExtensions: []
+2026-01-20 17:45:54,745 WARN [qtp1699679644-384] com.metaphacts.rest.DefaultExceptionMapper - Unhandled error during web request: Not a valid (absolute) IRI: charlie@student.org
+2026-01-20 17:46:41,173 WARN [qtp1699679644-323] com.metaphacts.rest.DefaultExceptionMapper - Unhandled error during web request: Not a valid (absolute) IRI: charlie@student.org
+2026-01-20 17:47:08,444 WARN [qtp1699679644-386] com.metaphacts.rest.DefaultExceptionMapper - Unhandled error during web request: Not a valid (absolute) IRI: charlie@student.org
+2026-01-20 17:47:37,762 WARN [qtp1699679644-384] com.metaphacts.rest.DefaultExceptionMapper - Unhandled error during web request: Not a valid (absolute) IRI: charlie@student.org
+2026-01-20 17:48:15,724 WARN [qtp1699679644-386] com.metaphacts.rest.DefaultExceptionMapper - Unhandled error during web request: Not a valid (absolute) IRI: charlie@student.org
+2026-01-20 17:48:35,877 WARN [qtp1699679644-323] com.metaphacts.rest.DefaultExceptionMapper - Unhandled error during web request: Not a valid (absolute) IRI: charlie@student.org
+2026-01-20 17:49:25,291 WARN [qtp1699679644-384] com.metaphacts.rest.DefaultExceptionMapper - Unhandled error during web request: Not a valid (absolute) IRI: charlie@student.org
+2026-01-20 17:50:14,549 WARN [qtp1699679644-384] com.metaphacts.rest.DefaultExceptionMapper - Unhandled error during web request: Not a valid (absolute) IRI: charlie@student.org
+2026-01-20 18:32:12,788 INFO [qtp1699679644-455] com.metaphacts.repository.graphdb.GraphDBConnectorManager - No GraphDB connectors found in repository 'default' that can be used for optimized full text search. Falling back to SPARQL 1.1 regex based search. Refer to the GraphDB documentation for setting up a Connector that can be used for fulltext search.

@@ -1,0 +1,202 @@
+
+<http://localhost:10214/container/ontodiaDiagramContainer/lkpVxxHTrPsTGvVdSWAAmaIMMmXyqAMgQeBfWdYd/context> {
+  _:genid-94ee1340b6e04cc1be3a4e65ac975062476-b0 a <http://ontodia.org/schema/v1#Layout>;
+    <http://ontodia.org/schema/v1#hasElement> <http://ontodia.org/data/e_3ff3a75595e443f4109eb575610acfc8>,
+      <http://ontodia.org/data/e_cdd97f78023c355dca04300b5488f739>, <http://ontodia.org/data/e_cc731f363eaec088098e67f6cf702ff0>,
+      <http://ontodia.org/data/e_e0c7a362ccd7329ce1e1789eb6a20737>, <http://ontodia.org/data/e_cb5289d042fd1383a92eb441cbcc3440>,
+      <http://ontodia.org/data/e_297437483307f17a04ec243d776e0a81>, <http://ontodia.org/data/e_09bbcf7f095e50986db2dada0fa79ed6>,
+      <http://ontodia.org/data/e_00e050a73a47ea39de7855c9edecce13>;
+    <http://ontodia.org/schema/v1#hasLink> <http://ontodia.org/data/l_43fba0e0d74dd6f2b9bd145a9cc3afe4>,
+      <http://ontodia.org/data/l_2bf2c56af262f71a9febd68c7205023f>, <http://ontodia.org/data/l_44fb4952e6b607a0c979d8d6d74a8bf1>,
+      <http://ontodia.org/data/l_f3854bdbcd0b33d3162528511c3cf98e>, <http://ontodia.org/data/l_33af7e73453854d57f594a13dd2bcfce>,
+      <http://ontodia.org/data/l_b60d0e28d9e755655ba45e68de591cb8>, <http://ontodia.org/data/l_471501858a3404263c0ff3e283fda26b>,
+      <http://ontodia.org/data/l_dfb0ae32b9f1ef52bcf977b55a0684be>, <http://ontodia.org/data/l_4d27d357bde4f1555b3e6957e4496605>,
+      <http://ontodia.org/data/l_9f286bfbab7fffff2a05203ca730824c>, <http://ontodia.org/data/l_f35425010597370312bbffc86fece6f1>,
+      <http://ontodia.org/data/l_74e9aa13b131c3540130dd89bf08fe1e>, <http://ontodia.org/data/l_4d50f8e074a194069c34394bdf94726e> .
+  
+  _:genid-94ee1340b6e04cc1be3a4e65ac975062476-b10 <http://ontodia.org/schema/v1#xCoordValue>
+      -236;
+    <http://ontodia.org/schema/v1#yCoordValue> 132 .
+  
+  _:genid-94ee1340b6e04cc1be3a4e65ac975062476-b12 <http://ontodia.org/schema/v1#xCoordValue>
+      -4.851014142839395E1;
+    <http://ontodia.org/schema/v1#yCoordValue> 5.653675273847469E1 .
+  
+  _:genid-94ee1340b6e04cc1be3a4e65ac975062476-b14 <http://ontodia.org/schema/v1#xCoordValue>
+      137;
+    <http://ontodia.org/schema/v1#yCoordValue> -86 .
+  
+  _:genid-94ee1340b6e04cc1be3a4e65ac975062476-b16 <http://ontodia.org/schema/v1#xCoordValue>
+      -296;
+    <http://ontodia.org/schema/v1#yCoordValue> -71 .
+  
+  _:genid-94ee1340b6e04cc1be3a4e65ac975062476-b18 a <http://ontodia.org/schema/v1#LinkTypeOptions>;
+    <http://ontodia.org/schema/v1#property> <http://www.metaphacts.com/metaschema#relation-owl>;
+    <http://ontodia.org/schema/v1#showLabel> true;
+    <http://ontodia.org/schema/v1#visible> false .
+  
+  _:genid-94ee1340b6e04cc1be3a4e65ac975062476-b2 <http://ontodia.org/schema/v1#xCoordValue>
+      -5.882922201711693E2;
+    <http://ontodia.org/schema/v1#yCoordValue> -1.385666931809502E2 .
+  
+  _:genid-94ee1340b6e04cc1be3a4e65ac975062476-b4 <http://ontodia.org/schema/v1#xCoordValue>
+      -5.82915834587262E2;
+    <http://ontodia.org/schema/v1#yCoordValue> 1.663163734117309E1 .
+  
+  _:genid-94ee1340b6e04cc1be3a4e65ac975062476-b6 <http://ontodia.org/schema/v1#xCoordValue>
+      -5.550425280078937E2;
+    <http://ontodia.org/schema/v1#yCoordValue> 3.15029651242626E2 .
+  
+  _:genid-94ee1340b6e04cc1be3a4e65ac975062476-b8 <http://ontodia.org/schema/v1#xCoordValue>
+      137;
+    <http://ontodia.org/schema/v1#yCoordValue> 184 .
+  
+  <http://localhost:10214/container/ontodiaDiagramContainer/lkpVxxHTrPsTGvVdSWAAmaIMMmXyqAMgQeBfWdYd>
+    a <http://ontodia.org/schema/v1#Diagram>, <http://www.w3.org/ns/prov#Entity>, <http://www.w3.org/ns/ldp#Resource>;
+    <http://ontodia.org/schema/v1#layoutData> _:genid-94ee1340b6e04cc1be3a4e65ac975062476-b0;
+    <http://ontodia.org/schema/v1#linkTypeOptions> _:genid-94ee1340b6e04cc1be3a4e65ac975062476-b18;
+    <http://www.metaphacts.com/ontologies/platform#diagramForOntology> <http://ontologies.metaphacts.com/nobelprizes-extension/0.1>;
+    <http://www.metaphacts.com/ontologies/platform#diagramKind> <http://www.metaphacts.com/ontologies/platform#OntologyDiagram>;
+    <http://www.metaphacts.com/ontologies/platform#isDefaultDiagram> "true";
+    <http://www.w3.org/2000/01/rdf-schema#label> "Diagram";
+    <http://www.w3.org/ns/prov#wasAttributedTo> <http://www.metaphacts.com/resource/user/admin>;
+    <http://www.w3.org/ns/prov#generatedAtTime> "2026-01-06T16:25:42.343Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+  
+  <http://ontodia.org/data/e_00e050a73a47ea39de7855c9edecce13> a <http://ontodia.org/schema/v1#Element>;
+    <http://ontodia.org/schema/v1#elementState> _:genid-94ee1340b6e04cc1be3a4e65ac975062476-b15;
+    <http://ontodia.org/schema/v1#isExpanded> false;
+    <http://ontodia.org/schema/v1#position> _:genid-94ee1340b6e04cc1be3a4e65ac975062476-b16;
+    <http://ontodia.org/schema/v1#resource> <http://data.nobelprize.org/terms/Laureate> .
+  
+  <http://ontodia.org/data/e_09bbcf7f095e50986db2dada0fa79ed6> a <http://ontodia.org/schema/v1#Element>;
+    <http://ontodia.org/schema/v1#elementState> _:genid-94ee1340b6e04cc1be3a4e65ac975062476-b13;
+    <http://ontodia.org/schema/v1#isExpanded> false;
+    <http://ontodia.org/schema/v1#position> _:genid-94ee1340b6e04cc1be3a4e65ac975062476-b14;
+    <http://ontodia.org/schema/v1#resource> <http://ontologies.metaphacts.com/nobelprizes-extension/Publication> .
+  
+  <http://ontodia.org/data/e_297437483307f17a04ec243d776e0a81> a <http://ontodia.org/schema/v1#Element>;
+    <http://ontodia.org/schema/v1#elementState> _:genid-94ee1340b6e04cc1be3a4e65ac975062476-b11;
+    <http://ontodia.org/schema/v1#isExpanded> true;
+    <http://ontodia.org/schema/v1#position> _:genid-94ee1340b6e04cc1be3a4e65ac975062476-b12;
+    <http://ontodia.org/schema/v1#resource> <http://ontodia.org/schema/v1#or-http%3A%2F%2Fontologies.metaphacts.com%2Fnobelprizes-extension%2FNominee%2Fhttp%3A%2F%2Fontologies.metaphacts.com%2Fnobelprizes-extension%2Fbecomes> .
+  
+  <http://ontodia.org/data/e_3ff3a75595e443f4109eb575610acfc8> a <http://ontodia.org/schema/v1#Element>;
+    <http://ontodia.org/schema/v1#elementState> _:genid-94ee1340b6e04cc1be3a4e65ac975062476-b1;
+    <http://ontodia.org/schema/v1#isExpanded> false;
+    <http://ontodia.org/schema/v1#position> _:genid-94ee1340b6e04cc1be3a4e65ac975062476-b2;
+    <http://ontodia.org/schema/v1#resource> <http://data.nobelprize.org/terms/NobelPrize> .
+  
+  <http://ontodia.org/data/e_cb5289d042fd1383a92eb441cbcc3440> a <http://ontodia.org/schema/v1#Element>;
+    <http://ontodia.org/schema/v1#elementState> _:genid-94ee1340b6e04cc1be3a4e65ac975062476-b9;
+    <http://ontodia.org/schema/v1#isExpanded> true;
+    <http://ontodia.org/schema/v1#position> _:genid-94ee1340b6e04cc1be3a4e65ac975062476-b10;
+    <http://ontodia.org/schema/v1#resource> <http://ontologies.metaphacts.com/nobelprizes-extension/HonoraryNominee> .
+  
+  <http://ontodia.org/data/e_cc731f363eaec088098e67f6cf702ff0> a <http://ontodia.org/schema/v1#Element>;
+    <http://ontodia.org/schema/v1#elementState> _:genid-94ee1340b6e04cc1be3a4e65ac975062476-b5;
+    <http://ontodia.org/schema/v1#isExpanded> true;
+    <http://ontodia.org/schema/v1#position> _:genid-94ee1340b6e04cc1be3a4e65ac975062476-b6;
+    <http://ontodia.org/schema/v1#resource> <http://xmlns.com/foaf/0.1/Agent> .
+  
+  <http://ontodia.org/data/e_cdd97f78023c355dca04300b5488f739> a <http://ontodia.org/schema/v1#Element>;
+    <http://ontodia.org/schema/v1#elementState> _:genid-94ee1340b6e04cc1be3a4e65ac975062476-b3;
+    <http://ontodia.org/schema/v1#isExpanded> false;
+    <http://ontodia.org/schema/v1#position> _:genid-94ee1340b6e04cc1be3a4e65ac975062476-b4;
+    <http://ontodia.org/schema/v1#resource> <http://data.nobelprize.org/terms/LaureateAward> .
+  
+  <http://ontodia.org/data/e_e0c7a362ccd7329ce1e1789eb6a20737> a <http://ontodia.org/schema/v1#Element>;
+    <http://ontodia.org/schema/v1#elementState> _:genid-94ee1340b6e04cc1be3a4e65ac975062476-b7;
+    <http://ontodia.org/schema/v1#isExpanded> true;
+    <http://ontodia.org/schema/v1#position> _:genid-94ee1340b6e04cc1be3a4e65ac975062476-b8;
+    <http://ontodia.org/schema/v1#resource> <http://ontologies.metaphacts.com/nobelprizes-extension/Nominee> .
+  
+  <http://ontodia.org/data/l_2bf2c56af262f71a9febd68c7205023f> a <http://ontodia.org/schema/v1#Link>;
+    <http://ontodia.org/schema/v1#property> <http://www.metaphacts.com/metaschema#relation>;
+    <http://ontodia.org/schema/v1#resource> <http://data.nobelprize.org/terms/nobelPrize>;
+    <http://ontodia.org/schema/v1#source> <http://ontodia.org/data/e_00e050a73a47ea39de7855c9edecce13>;
+    <http://ontodia.org/schema/v1#target> <http://ontodia.org/data/e_3ff3a75595e443f4109eb575610acfc8>;
+    <http://ontodia.org/schema/v1#vertex> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+  
+  <http://ontodia.org/data/l_33af7e73453854d57f594a13dd2bcfce> a <http://ontodia.org/schema/v1#Link>;
+    <http://ontodia.org/schema/v1#property> <http://www.metaphacts.com/metaschema#relation-owl>;
+    <http://ontodia.org/schema/v1#resource> <http://data.nobelprize.org/terms/nobelPrize>;
+    <http://ontodia.org/schema/v1#source> <http://ontodia.org/data/e_00e050a73a47ea39de7855c9edecce13>;
+    <http://ontodia.org/schema/v1#target> <http://ontodia.org/data/e_3ff3a75595e443f4109eb575610acfc8>;
+    <http://ontodia.org/schema/v1#vertex> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+  
+  <http://ontodia.org/data/l_43fba0e0d74dd6f2b9bd145a9cc3afe4> a <http://ontodia.org/schema/v1#Link>;
+    <http://ontodia.org/schema/v1#property> <http://www.metaphacts.com/metaschema#relation>;
+    <http://ontodia.org/schema/v1#resource> <http://ontodia.org/schema/v1#blank:rdf:868ecc88f66b8c0f1762883a5b8c04>;
+    <http://ontodia.org/schema/v1#source> <http://ontodia.org/data/e_09bbcf7f095e50986db2dada0fa79ed6>;
+    <http://ontodia.org/schema/v1#target> <http://ontodia.org/data/e_00e050a73a47ea39de7855c9edecce13>;
+    <http://ontodia.org/schema/v1#vertex> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+  
+  <http://ontodia.org/data/l_44fb4952e6b607a0c979d8d6d74a8bf1> a <http://ontodia.org/schema/v1#Link>;
+    <http://ontodia.org/schema/v1#property> <http://www.metaphacts.com/metaschema#relation>;
+    <http://ontodia.org/schema/v1#resource> <http://data.nobelprize.org/terms/laureate>;
+    <http://ontodia.org/schema/v1#source> <http://ontodia.org/data/e_cdd97f78023c355dca04300b5488f739>;
+    <http://ontodia.org/schema/v1#target> <http://ontodia.org/data/e_00e050a73a47ea39de7855c9edecce13>;
+    <http://ontodia.org/schema/v1#vertex> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+  
+  <http://ontodia.org/data/l_471501858a3404263c0ff3e283fda26b> a <http://ontodia.org/schema/v1#Link>;
+    <http://ontodia.org/schema/v1#property> <http://www.metaphacts.com/metaschema#relation-owl>;
+    <http://ontodia.org/schema/v1#resource> <http://data.nobelprize.org/terms/laureate>;
+    <http://ontodia.org/schema/v1#source> <http://ontodia.org/data/e_cdd97f78023c355dca04300b5488f739>;
+    <http://ontodia.org/schema/v1#target> <http://ontodia.org/data/e_00e050a73a47ea39de7855c9edecce13>;
+    <http://ontodia.org/schema/v1#vertex> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+  
+  <http://ontodia.org/data/l_4d27d357bde4f1555b3e6957e4496605> a <http://ontodia.org/schema/v1#Link>;
+    <http://ontodia.org/schema/v1#property> <http://www.w3.org/2000/01/rdf-schema#subClassOf>;
+    <http://ontodia.org/schema/v1#source> <http://ontodia.org/data/e_00e050a73a47ea39de7855c9edecce13>;
+    <http://ontodia.org/schema/v1#target> <http://ontodia.org/data/e_cc731f363eaec088098e67f6cf702ff0>;
+    <http://ontodia.org/schema/v1#vertex> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+  
+  <http://ontodia.org/data/l_4d50f8e074a194069c34394bdf94726e> a <http://ontodia.org/schema/v1#Link>;
+    <http://ontodia.org/schema/v1#property> <http://www.metaphacts.com/metaschema#relation-or-tail>;
+    <http://ontodia.org/schema/v1#source> <http://ontodia.org/data/e_297437483307f17a04ec243d776e0a81>;
+    <http://ontodia.org/schema/v1#target> <http://ontodia.org/data/e_cb5289d042fd1383a92eb441cbcc3440>;
+    <http://ontodia.org/schema/v1#vertex> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+  
+  <http://ontodia.org/data/l_74e9aa13b131c3540130dd89bf08fe1e> a <http://ontodia.org/schema/v1#Link>;
+    <http://ontodia.org/schema/v1#property> <http://www.metaphacts.com/metaschema#relation-or-tail>;
+    <http://ontodia.org/schema/v1#source> <http://ontodia.org/data/e_297437483307f17a04ec243d776e0a81>;
+    <http://ontodia.org/schema/v1#target> <http://ontodia.org/data/e_00e050a73a47ea39de7855c9edecce13>;
+    <http://ontodia.org/schema/v1#vertex> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+  
+  <http://ontodia.org/data/l_9f286bfbab7fffff2a05203ca730824c> a <http://ontodia.org/schema/v1#Link>;
+    <http://ontodia.org/schema/v1#property> <http://www.w3.org/2000/01/rdf-schema#subClassOf>;
+    <http://ontodia.org/schema/v1#source> <http://ontodia.org/data/e_cb5289d042fd1383a92eb441cbcc3440>;
+    <http://ontodia.org/schema/v1#target> <http://ontodia.org/data/e_cc731f363eaec088098e67f6cf702ff0>;
+    <http://ontodia.org/schema/v1#vertex> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+  
+  <http://ontodia.org/data/l_b60d0e28d9e755655ba45e68de591cb8> a <http://ontodia.org/schema/v1#Link>;
+    <http://ontodia.org/schema/v1#property> <http://www.metaphacts.com/metaschema#relation-owl>;
+    <http://ontodia.org/schema/v1#resource> <http://data.nobelprize.org/terms/laureateAward>;
+    <http://ontodia.org/schema/v1#source> <http://ontodia.org/data/e_00e050a73a47ea39de7855c9edecce13>;
+    <http://ontodia.org/schema/v1#target> <http://ontodia.org/data/e_cdd97f78023c355dca04300b5488f739>;
+    <http://ontodia.org/schema/v1#vertex> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+  
+  <http://ontodia.org/data/l_dfb0ae32b9f1ef52bcf977b55a0684be> a <http://ontodia.org/schema/v1#Link>;
+    <http://ontodia.org/schema/v1#property> <http://www.w3.org/2000/01/rdf-schema#subClassOf>;
+    <http://ontodia.org/schema/v1#source> <http://ontodia.org/data/e_e0c7a362ccd7329ce1e1789eb6a20737>;
+    <http://ontodia.org/schema/v1#target> <http://ontodia.org/data/e_cc731f363eaec088098e67f6cf702ff0>;
+    <http://ontodia.org/schema/v1#vertex> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+  
+  <http://ontodia.org/data/l_f35425010597370312bbffc86fece6f1> a <http://ontodia.org/schema/v1#Link>;
+    <http://ontodia.org/schema/v1#linkState> _:genid-94ee1340b6e04cc1be3a4e65ac975062476-b17;
+    <http://ontodia.org/schema/v1#property> <http://www.metaphacts.com/metaschema#relation-or-head>;
+    <http://ontodia.org/schema/v1#resource> <http://ontodia.org/schema/v1#blank:rdf:8f560dc3-c8d4-462b-bdd6-8c2d1840f5a6>;
+    <http://ontodia.org/schema/v1#source> <http://ontodia.org/data/e_e0c7a362ccd7329ce1e1789eb6a20737>;
+    <http://ontodia.org/schema/v1#target> <http://ontodia.org/data/e_297437483307f17a04ec243d776e0a81>;
+    <http://ontodia.org/schema/v1#vertex> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+  
+  <http://ontodia.org/data/l_f3854bdbcd0b33d3162528511c3cf98e> a <http://ontodia.org/schema/v1#Link>;
+    <http://ontodia.org/schema/v1#property> <http://www.metaphacts.com/metaschema#relation>;
+    <http://ontodia.org/schema/v1#resource> <http://purl.org/dc/terms/isPartOf>;
+    <http://ontodia.org/schema/v1#source> <http://ontodia.org/data/e_cdd97f78023c355dca04300b5488f739>;
+    <http://ontodia.org/schema/v1#target> <http://ontodia.org/data/e_3ff3a75595e443f4109eb575610acfc8>;
+    <http://ontodia.org/schema/v1#vertex> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+  
+  <http://www.metaphacts.com/ontologies/platform#ontodiaDiagramContainer> <http://www.w3.org/ns/ldp#contains>
+      <http://localhost:10214/container/ontodiaDiagramContainer/lkpVxxHTrPsTGvVdSWAAmaIMMmXyqAMgQeBfWdYd> .
+}

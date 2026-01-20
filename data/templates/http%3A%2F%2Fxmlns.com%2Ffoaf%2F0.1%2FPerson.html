@@ -1,0 +1,58 @@
+<section class="entity-header">
+  <h1>
+    <mp-label iri="{{page-resource}}"></mp-label>
+  </h1>
+</section>
+
+<section class="entity-summary">
+  <semantic-query
+    query="
+      PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+      PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+      SELECT ?email ?org ?orgLabel WHERE {
+        VALUES ?entity { <{{page-resource}}> }
+
+        OPTIONAL {
+          ?entity foaf:mbox ?email
+        }
+
+        OPTIONAL {
+          ?entity foaf:member ?org .
+          ?org rdfs:label ?orgLabel
+        }
+      }
+    "
+    template="{{> summary}}">
+  </semantic-query>
+
+  <template id="summary">
+    <ul>
+      {{#each bindings}}
+        {{#if email}}
+          <li>Email: {{email.value}}</li>
+        {{/if}}
+
+        {{#if org}}
+          <li>
+            Organization:
+            <semantic-link iri="{{org.value}}">
+              {{orgLabel.value}}
+            </semantic-link>
+          </li>
+        {{/if}}
+      {{/each}}
+    </ul>
+  </template>
+</section>
+
+<section class="entity-details">
+  <semantic-table
+    query="
+      SELECT ?p ?o WHERE {
+        VALUES ?entity { <{{page-resource}}> }
+        ?entity ?p ?o
+      }
+    ">
+  </semantic-table>
+</section>

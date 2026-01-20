@@ -1,0 +1,45 @@
+<div class="page">
+  <h1>Knowledge Graph Search</h1>
+  <!-- Documentation based basic-semantic-search -->
+  <semantic-search
+  search-profile='{
+  "categories": [
+    {
+      "iri": "<http://xmlns.com/foaf/0.1/Person>",
+      "label": "Person",
+      "thumbnail": "../images/help/thenounproject/noun_1113333.svg"
+    }
+  ],
+  "relations": [
+    {
+      "iri": "<http://xmlns.com/foaf/0.1/knows>",
+      "label": "knows",
+      "hasDomain": "<http://xmlns.com/foaf/0.1/Person>",
+      "hasRange": "<http://xmlns.com/foaf/0.1/Person>"
+    }
+  ]
+  }'> <!-- 1. search profile configuration -->
+    <semantic-search-query-universal id="search-definition"><!-- 2. search definition --></semantic-search-query-universal>
+
+    <!-- 3. faceting -->
+    <semantic-search-facet-store id="facet"></semantic-search-facet-store>
+    <semantic-search-facet-group></semantic-search-facet-group>
+
+    <semantic-search-result-holder>
+      <semantic-search-result> <!-- 4. result visualization -->
+        <!-- it is possible to use any semantic-* visualization component to
+          visualize search results, e.g semantic-table -->
+        <semantic-table
+          id='test'
+          query='
+            SELECT ?subject ?label WHERE {
+              ?subject rdfs:label ?label .
+            }
+          '
+          >
+        </semantic-table>
+      </semantic-search-result>
+    </semantic-search-result-holder>
+  </semantic-search>
+
+</div>

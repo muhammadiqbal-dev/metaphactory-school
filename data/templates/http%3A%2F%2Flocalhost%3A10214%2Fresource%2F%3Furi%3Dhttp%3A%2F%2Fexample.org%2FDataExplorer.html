@@ -1,0 +1,90 @@
+{{> Platform:SearchResultsFragments::defaultStyle}}
+
+<ol class="page-breadcrumb">
+  <li>
+    <mp-link title="Start" url="{{page-publicPath}}/">Start</mp-link>
+  </li>
+  <li class="active">My Page</li>
+</ol>
+
+<semantic-search id="search1" search-profile='{
+  "loadByDomains": [
+    "<http://ontologies.metaphacts.com/test/Student>",
+    "<http://ontologies.metaphacts.com/test/Subject>"
+  ]
+}' categories='{
+  "<http://ontologies.metaphacts.com/test/Student>": [
+    {
+      "queryPattern": "$subject ?__relation__ ?__value__",
+      "kind": "hierarchy",
+      "treePatterns": {
+        "kind": "simple",
+        "schemePattern": "?item skos:broader+|^skos:narrower+ <https://vocabularies.metaphacts.com/test-vocab/79d9b8a5-dc46-4da7-9b5f-10c48a26f09a>"
+      }
+    }
+  ],
+  "<http://ontologies.metaphacts.com/test/Subject>": [
+    {
+      "queryPattern": "$subject ?__relation__ ?__value__",
+      "kind": "hierarchy",
+      "treePatterns": {
+        "kind": "simple",
+        "schemePattern": "?item skos:broader+|^skos:narrower+ <https://vocabularies.metaphacts.com/test-vocab/19a0fb55-8dfe-49fc-8580-51e825fd828c>"
+      }
+    }
+  ]
+}'>
+  <div class="search">
+    <semantic-search-query-universal id="universal-search">
+    </semantic-search-query-universal>
+    <semantic-search-facet-store id="facet"></semantic-search-facet-store>
+    <semantic-search-result-group template="{{> searchResultGroupTemplate}}">
+      <template id="searchResultGroupTemplate">
+        <div class="searchTopMenu">
+          {{> Platform:SearchResultsFragments::startButton}}
+          {{> Platform:SearchResultsFragments::clearDomain}}
+        </div>
+        {{> Platform:SearchResultsFragments::searchResultGroupTemplate
+          showDomainSelector=true
+          showExplorationFacets=true
+        }}
+      </template>
+    </semantic-search-result-group>
+  </div>
+</semantic-search>
+
+
+
+
+<ol class="page-breadcrumb">
+  <li>
+    <mp-link title="Start" url="{{page-publicPath}}/">Start</mp-link>
+  </li>
+  <li class="active">My Page</li>
+</ol>
+
+<div class="page">
+  <div class="page__header-navtabs">
+    <div class="page__header-thumbnail">
+      Thumbnail
+    </div>
+    <div class="page__header-body">
+      <h1>Header</h1>
+    </div>
+  </div>
+
+  <bs-tabs id="nav-tabs" class="page__body-navtabs--borderless" unmount-on-exit=true>
+    <bs-tab event-key="1" title="Student">
+      <semantic-form for-class="http://ontologies.metaphacts.com/test/Student" new-subject-template="http://example.com/records/{{UUID}}">
+      </semantic-form>
+    </bs-tab>
+    <bs-tab event-key="2" title="Class">
+      <semantic-form for-class="http://ontologies.metaphacts.com/test/Class" new-subject-template="http://example.com/records/{{UUID}}">
+      </semantic-form>
+    </bs-tab>
+    <bs-tab event-key="3" title="Subject">
+      <semantic-form for-class="http://ontologies.metaphacts.com/test/Subject" new-subject-template="http://example.com/records/{{UUID}}">
+      </semantic-form>
+    </bs-tab>
+  </bs-tabs>
+</div>

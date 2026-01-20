@@ -1,0 +1,65 @@
+
+<http://localhost:10214/container/ontodiaDiagramContainer/diagram/context> {
+  _:genid-671723d83de24c1fa82482a63816f0ea779-b0 a <http://ontodia.org/schema/v1#Layout>;
+    <http://ontodia.org/schema/v1#hasElement> <http://ontodia.org/data/e_e33f3afcf459fe798947f33cc5b91171>,
+      <http://ontodia.org/data/e_f1524bd92120137629374df256b5f0bd>, <http://ontodia.org/data/e_6d65784304215d5976e2c83f6b404a33>;
+    <http://ontodia.org/schema/v1#hasLink> <http://ontodia.org/data/l_47e686277cd2caac670db0b88ea9512a>,
+      <http://ontodia.org/data/l_9a1860e7149d4800d301e8bb86e51a82> .
+  
+  _:genid-671723d83de24c1fa82482a63816f0ea779-b2 <http://ontodia.org/schema/v1#xCoordValue>
+      513;
+    <http://ontodia.org/schema/v1#yCoordValue> 145 .
+  
+  _:genid-671723d83de24c1fa82482a63816f0ea779-b4 <http://ontodia.org/schema/v1#xCoordValue>
+      586;
+    <http://ontodia.org/schema/v1#yCoordValue> -137 .
+  
+  _:genid-671723d83de24c1fa82482a63816f0ea779-b6 <http://ontodia.org/schema/v1#xCoordValue>
+      85;
+    <http://ontodia.org/schema/v1#yCoordValue> 9 .
+  
+  <http://localhost:10214/container/ontodiaDiagramContainer/diagram> a <http://ontodia.org/schema/v1#Diagram>,
+      <http://www.w3.org/ns/prov#Entity>, <http://www.w3.org/ns/ldp#Resource>;
+    <http://ontodia.org/schema/v1#layoutData> _:genid-671723d83de24c1fa82482a63816f0ea779-b0;
+    <http://www.metaphacts.com/ontologies/platform#diagramForOntology> <http://ontologies.metaphacts.com/test/0.1>;
+    <http://www.metaphacts.com/ontologies/platform#diagramKind> <http://www.metaphacts.com/ontologies/platform#OntologyDiagram>;
+    <http://www.metaphacts.com/ontologies/platform#isDefaultDiagram> "true";
+    <http://www.w3.org/2000/01/rdf-schema#label> "Diagram";
+    <http://www.w3.org/ns/prov#wasAttributedTo> <http://www.metaphacts.com/resource/user/admin>;
+    <http://www.w3.org/ns/prov#generatedAtTime> "2026-01-02T19:13:07.329Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+  
+  <http://ontodia.org/data/e_6d65784304215d5976e2c83f6b404a33> a <http://ontodia.org/schema/v1#Element>;
+    <http://ontodia.org/schema/v1#elementState> _:genid-671723d83de24c1fa82482a63816f0ea779-b5;
+    <http://ontodia.org/schema/v1#isExpanded> true;
+    <http://ontodia.org/schema/v1#position> _:genid-671723d83de24c1fa82482a63816f0ea779-b6;
+    <http://ontodia.org/schema/v1#resource> <http://ontologies.metaphacts.com/test/Student> .
+  
+  <http://ontodia.org/data/e_e33f3afcf459fe798947f33cc5b91171> a <http://ontodia.org/schema/v1#Element>;
+    <http://ontodia.org/schema/v1#elementState> _:genid-671723d83de24c1fa82482a63816f0ea779-b1;
+    <http://ontodia.org/schema/v1#isExpanded> true;
+    <http://ontodia.org/schema/v1#position> _:genid-671723d83de24c1fa82482a63816f0ea779-b2;
+    <http://ontodia.org/schema/v1#resource> <http://ontologies.metaphacts.com/test/Class> .
+  
+  <http://ontodia.org/data/e_f1524bd92120137629374df256b5f0bd> a <http://ontodia.org/schema/v1#Element>;
+    <http://ontodia.org/schema/v1#elementState> _:genid-671723d83de24c1fa82482a63816f0ea779-b3;
+    <http://ontodia.org/schema/v1#isExpanded> true;
+    <http://ontodia.org/schema/v1#position> _:genid-671723d83de24c1fa82482a63816f0ea779-b4;
+    <http://ontodia.org/schema/v1#resource> <http://ontologies.metaphacts.com/test/Subject> .
+  
+  <http://ontodia.org/data/l_47e686277cd2caac670db0b88ea9512a> a <http://ontodia.org/schema/v1#Link>;
+    <http://ontodia.org/schema/v1#property> <http://www.metaphacts.com/metaschema#relation>;
+    <http://ontodia.org/schema/v1#resource> <http://ontodia.org/schema/v1#blank:rdf:cf367df711200c786fd1dbfe44093>;
+    <http://ontodia.org/schema/v1#source> <http://ontodia.org/data/e_e33f3afcf459fe798947f33cc5b91171>;
+    <http://ontodia.org/schema/v1#target> <http://ontodia.org/data/e_f1524bd92120137629374df256b5f0bd>;
+    <http://ontodia.org/schema/v1#vertex> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+  
+  <http://ontodia.org/data/l_9a1860e7149d4800d301e8bb86e51a82> a <http://ontodia.org/schema/v1#Link>;
+    <http://ontodia.org/schema/v1#property> <http://www.metaphacts.com/metaschema#relation>;
+    <http://ontodia.org/schema/v1#resource> <http://ontodia.org/schema/v1#blank:rdf:7cf1c5ecb0115082a7eb06489481a8>;
+    <http://ontodia.org/schema/v1#source> <http://ontodia.org/data/e_6d65784304215d5976e2c83f6b404a33>;
+    <http://ontodia.org/schema/v1#target> <http://ontodia.org/data/e_e33f3afcf459fe798947f33cc5b91171>;
+    <http://ontodia.org/schema/v1#vertex> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+  
+  <http://www.metaphacts.com/ontologies/platform#ontodiaDiagramContainer> <http://www.w3.org/ns/ldp#contains>
+      <http://localhost:10214/container/ontodiaDiagramContainer/diagram> .
+}
